@@ -73,6 +73,24 @@ export async function deleteStorageFile(url) {
   }
 }
 
+// Converte um link de compartilhamento do Google Drive para o link
+// direto da imagem, que o navegador consegue exibir. Links diretos
+// (ImgBB, Cloudinary, Google Fotos lh3 etc.) passam como estão.
+// Ex.: drive.google.com/file/d/ID/view -> drive.google.com/uc?export=view&id=ID
+export function resolveImageUrl(raw) {
+  const url = (raw || "").trim();
+  if (!url) return "";
+  const driveFile = url.match(/drive\.google\.com\/file\/d\/([^/ ?#]+)/);
+  if (driveFile) {
+    return `https://drive.google.com/uc?export=view&id=${driveFile[1]}`;
+  }
+  const driveId = url.match(/drive\.google\.com\/.*[?&]id=([^&#]+)/);
+  if (driveId) {
+    return `https://drive.google.com/uc?export=view&id=${driveId[1]}`;
+  }
+  return url;
+}
+
 // Converte um arquivo de imagem para data URI (usado quando o Storage
 // ainda não está ativo: a foto fica salva dentro do documento do produto).
 export function fileToDataUrl(file) {

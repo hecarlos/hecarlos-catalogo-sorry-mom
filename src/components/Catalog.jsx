@@ -1,6 +1,7 @@
 import { useState } from "react";
 import { IMAGES } from "../data/images";
 import { WHATSAPP_URL, formatPrice, whatsappLink } from "../data/seed";
+import { resolveImageUrl } from "../firebase/catalog";
 
 // Página pública do catálogo: grade de joias + detalhe ao clicar.
 // A foto de cada cartão é a FOTO DO PRODUTO. Fotos de trabalho (em
@@ -39,7 +40,7 @@ export default function Catalog({ products, onAdmin }) {
             onClick={() => setSelected(p)}
           >
             {p.image ? (
-              <img src={p.image} alt={p.name} loading="lazy" />
+              <img src={resolveImageUrl(p.image)} alt={p.name} loading="lazy" />
             ) : (
               <div
                 style={{
@@ -104,8 +105,8 @@ export default function Catalog({ products, onAdmin }) {
 }
 
 function ProductDetail({ product, onClose }) {
-  const [big, setBig] = useState(product.image || "");
-  const workPhotos = product.workPhotos || [];
+  const [big, setBig] = useState(resolveImageUrl(product.image) || "");
+  const workPhotos = (product.workPhotos || []).map(resolveImageUrl);
   const variants = product.variants || [];
 
   return (

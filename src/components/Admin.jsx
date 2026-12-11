@@ -14,6 +14,7 @@ import {
   uploadProductImage,
   fileToDataUrl,
   importFromSupplier,
+  resolveImageUrl,
 } from "../firebase/catalog";
 import { ADMIN_EMAIL, SEED_PRODUCTS, formatPrice } from "../data/seed";
 import { IMAGES } from "../data/images";
@@ -339,6 +340,32 @@ function ProductForm({ product, onClose, onSaved, onError }) {
     specsText: (product.specs || []).join("\n"),
   });
   const [busy, setBusy] = useState(false);
+  const [mainLink, setMainLink] = useState("");
+  const [workLink, setWorkLink] = useState("");
+
+  function useMainLink() {
+    const url = resolveImageUrl(mainLink);
+    if (!url) {
+      onError("Cole o link da foto do Drive ou um link direto de imagem.");
+      return;
+    }
+    set("image", url);
+    setMainLink("");
+  }
+
+  function useWorkLink() {
+    const url = resolveImageUrl(workLink);
+    if (!url) {
+      onError("Cole o link da foto do Drive ou um link direto de imagem.");
+      return;
+    }
+    if ((form.workPhotos || []).length >= 4) {
+      onError("Cada joia aceita no máximo 4 fotos de trabalho.");
+      return;
+    }
+    set("workPhotos", [...(form.workPhotos || []), url]);
+    setWorkLink("");
+  }
 
   function set(key, value) {
     setForm((f) => ({ ...f, [key]: value }));
@@ -356,6 +383,8 @@ function ProductForm({ product, onClose, onSaved, onError }) {
     try {
       const toSave = {
         ...form,
+        image: resolveImageUrl(form.image),
+        workPhotos: (form.workPhotos || []).map(resolveImageUrl),
         priceCents: parseReais(form.priceReais),
         placementFeeCents: parseReais(form.placementReais),
         specs: form.specsText.split("\n").map((s) => s.trim()).filter(Boolean),
@@ -438,15 +467,33 @@ function ProductForm({ product, onClose, onSaved, onError }) {
 
           <h3 className="section-title">Foto do produto (principal)</h3>
           {form.image ? (
-            <img src={form.image} alt="Foto do produto" style={{ width: 160, height: 160, objectFit: "cover", borderRadius: 12, border: "1px solid var(--line)" }} />
+            <img src={resolveImageUrl(form.image)} alt="Foto do produto" style={{ width: 160, height: 160, objectFit: "cover", borderRadius: 12, border: "1px solid var(--line)" }} />
           ) : (
             <p className="note">Sem foto do produto ainda.</p>
           )}
           <div style={{ marginTop: 10 }}>
             <label className="btn btn-ghost btn-sm" style={{ display: "inline-block" }}>
-              Trocar foto do produto
+              {form.image ? "Trocar foto do produto" : "Adicionar foto do produto"}
               <input type="file" accept="image/*" style={{ display: "none" }} onChange={(e) => pickMainPhoto(e.target.files[0])} />
             </label>
+          </div>
+          <div style={{ marginTop: 10 }}>
+            <label>Ou cole o link da foto (Google Drive ou link direto)</label>
+            <div style={{ display: "flex", gap: 8, marginTop: 4 }}>
+              <input
+                value={mainLink}
+                onChange={(e) => setMainLink(e.target.value)}
+                placeholder="Cole aqui o link da foto do Drive"
+                style={{ flex: 1 }}
+              />
+              <button className="btn btn-pink btn-sm" type="button" onClick={useMainLink}>
+                Usar link
+              </button>
+            </div>
+            <p className="note">
+              No Drive: suba a foto na pasta do catálogo, compartilhe como
+              “qualquer pessoa com o link” e cole o link aqui.
+            </p>
           </div>
 
           <h3 className="section-title">
@@ -455,7 +502,7 @@ function ProductForm({ product, onClose, onSaved, onError }) {
           <div className="work-grid">
             {(form.workPhotos || []).map((url, i) => (
               <div key={i} style={{ position: "relative" }}>
-                <img src={url} alt={`Trabalho ${i + 1}`} />
+                <img src={resolveImageUrl(url)} alt={`Trabalho ${i + 1}`} />
                 <button
                   className="btn btn-ghost btn-sm"
                   style={{ marginTop: 6 }}
@@ -469,12 +516,28 @@ function ProductForm({ product, onClose, onSaved, onError }) {
             ))}
           </div>
           {(form.workPhotos || []).length < 4 ? (
-            <div style={{ marginTop: 10 }}>
-              <label className="btn btn-ghost btn-sm" style={{ display: "inline-block" }}>
-                + Adicionar foto de trabalho
-                <input type="file" accept="image/*" style={{ display: "none" }} onChange={(e) => addWorkPhoto(e.target.files[0])} />
-              </label>
-            </div>
+            <>
+              <div style={{ marginTop: 10 }}>
+                <label className="btn btn-ghost btn-sm" style={{ display: "inline-block" }}>
+                  + Adicionar foto de trabalho
+                  <input type="file" accept="image/*" style={{ display: "none" }} onChange={(e) => addWorkPhoto(e.target.files[0])} />
+                </label>
+              </div>
+              <div style={{ marginTop: 10 }}>
+                <label>Ou cole o link da foto de trabalho (Drive ou link direto)</label>
+                <div style={{ display: "flex", gap: 8, marginTop: 4 }}>
+                  <input
+                    value={workLink}
+                    onChange={(e) => setWorkLink(e.target.value)}
+                    placeholder="Cole aqui o link da foto do Drive"
+                    style={{ flex: 1 }}
+                  />
+                  <button className="btn btn-pink btn-sm" type="button" onClick={useWorkLink}>
+                    Usar link
+                  </button>
+                </div>
+              </div>
+            </>
           ) : null}
 
           <div className="modal-actions">
