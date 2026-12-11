@@ -1,1 +1,19 @@
-cnVsZXNfdmVyc2lvbiA9ICcyJzsKCi8vIFJlZ3JhcyBkbyBTdG9yYWdlIOKAlCBDYXTDoWxvZ28gU29ycnkgTW9tLgovLwovLyAtIFRvZG8gbXVuZG8gTMOKIGFzIGZvdG9zIGRvcyBwcm9kdXRvcyAobyBjYXTDoWxvZ28gw6kgcMO6YmxpY28pLgovLyAtIFPDsyBhIGFkbWluaXN0cmFkb3JhIChlLW1haWwgcGVyZWlyYWdpc2VsZTk4OEBnbWFpbC5jb20pIEVOVklBIGUgQVBBR0EuCi8vIC0gQXJxdWl2byBkZSBmb3RvOiBubyBtw6F4aW1vIDUgTUIuCi8vCi8vIFB1YmxpY2FyIGNvbTogZmlyZWJhc2UgZGVwbG95IC0tb25seSBzdG9yYWdlCnNlcnZpY2UgZmlyZWJhc2Uuc3RvcmFnZSB7CiAgbWF0Y2ggL2Ive2J1Y2tldH0vbyB7CiAgICBtYXRjaCAvcHJvZHVjdHMve2FsbFBhdGhzPSoqfSB7CiAgICAgIGFsbG93IHJlYWQ6IGlmIHRydWU7CiAgICAgIGFsbG93IHdyaXRlOiBpZiByZXF1ZXN0LmF1dGggIT0gbnVsbCAmJgogICAgICAgIHJlcXVlc3QuYXV0aC50b2tlbi5lbWFpbCA9PSAncGVyZWlyYWdpc2VsZTk4OEBnbWFpbC5jb20nICYmCiAgICAgICAgcmVxdWVzdC5yZXNvdXJjZS5zaXplIDwgNSAqIDEwMjQgKiAxMDI0OwogICAgfQogIH0KfQo=
+rules_version = '2';
+
+// Regras do Storage — Catálogo Sorry Mom.
+//
+// - Todo mundo LÊ as fotos dos produtos (o catálogo é público).
+// - Só a administradora (e-mail pereiragisele988@gmail.com) ENVIA e APAGA.
+// - Arquivo de foto: no máximo 5 MB.
+//
+// Publicar com: firebase deploy --only storage
+service firebase.storage {
+  match /b/{bucket}/o {
+    match /products/{allPaths=**} {
+      allow read: if true;
+      allow write: if request.auth != null &&
+        request.auth.token.email == 'pereiragisele988@gmail.com' &&
+        request.resource.size < 5 * 1024 * 1024;
+    }
+  }
+}

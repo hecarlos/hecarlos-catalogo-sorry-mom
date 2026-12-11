@@ -1,1 +1,492 @@
-aW1wb3J0IHsgdXNlU3RhdGUgfSBmcm9tICJyZWFjdCI7CmltcG9ydCB7CiAgc2lnbkluV2l0aEVtYWlsQW5kUGFzc3dvcmQsCiAgc2lnbk91dCwKICB1cGRhdGVQYXNzd29yZCwKICBFbWFpbEF1dGhQcm92aWRlciwKICByZWF1dGhlbnRpY2F0ZVdpdGhDcmVkZW50aWFsLAp9IGZyb20gImZpcmViYXNlL2F1dGgiOwppbXBvcnQgeyBhdXRoLCBmaXJlYmFzZUNvbmZpZ3VyZWQsIHN0b3JhZ2UgfSBmcm9tICIuLi9maXJlYmFzZS9jb25maWciOwppbXBvcnQgewogIHNhdmVQcm9kdWN0LAogIHJlbW92ZVByb2R1Y3QsCiAgc2VlZEZpcmVzdG9yZSwKICB1cGxvYWRQcm9kdWN0SW1hZ2UsCiAgZmlsZVRvRGF0YVVybCwKICBpbXBvcnRGcm9tU3VwcGxpZXIsCn0gZnJvbSAiLi4vZmlyZWJhc2UvY2F0YWxvZyI7CmltcG9ydCB7IEFETUlOX0VNQUlMLCBTRUVEX1BST0RVQ1RTLCBmb3JtYXRQcmljZSB9IGZyb20gIi4uL2RhdGEvc2VlZCI7CmltcG9ydCB7IElNQUdFUyB9IGZyb20gIi4uL2RhdGEvaW1hZ2VzIjsKCi8vIMOBcmVhIGRhIEdpc2VsZTogc8OzIGVsYSBlbnRyYSwgY29tIGUtbWFpbCBlIHNlbmhhLiBTZW0gRmlyZWJhc2UKLy8gY29uZmlndXJhZG8sIG1vc3RyYSBvIHBhc3NvIGEgcGFzc28gZGUgYXRpdmHDp8OjbyBlbSB2ZXogZG8gbG9naW4uCmV4cG9ydCBkZWZhdWx0IGZ1bmN0aW9uIEFkbWluKHsgcHJvZHVjdHMsIG9uQmFjayB9KSB7CiAgY29uc3QgW3VzZXIsIHNldFVzZXJdID0gdXNlU3RhdGUobnVsbCk7CiAgY29uc3QgW2VtYWlsLCBzZXRFbWFpbF0gPSB1c2VTdGF0ZShBRE1JTl9FTUFJTCk7CiAgY29uc3QgW3Bhc3N3b3JkLCBzZXRQYXNzd29yZF0gPSB1c2VTdGF0ZSgiIik7CiAgY29uc3QgW2Vycm9yLCBzZXRFcnJvcl0gPSB1c2VTdGF0ZSgiIik7CiAgY29uc3QgW2J1c3ksIHNldEJ1c3ldID0gdXNlU3RhdGUoZmFsc2UpOwoKICBhc3luYyBmdW5jdGlvbiBkb0xvZ2luKGUpIHsKICAgIGUucHJldmVudERlZmF1bHQoKTsKICAgIHNldEVycm9yKCIiKTsKICAgIHNldEJ1c3kodHJ1ZSk7CiAgICB0cnkgewogICAgICBjb25zdCBjcmVkID0gYXdhaXQgc2lnbkluV2l0aEVtYWlsQW5kUGFzc3dvcmQoYXV0aCwgZW1haWwudHJpbSgpLCBwYXNzd29yZCk7CiAgICAgIGlmIChjcmVkLnVzZXIuZW1haWwgIT09IEFETUlOX0VNQUlMKSB7CiAgICAgICAgYXdhaXQgc2lnbk91dChhdXRoKTsKICAgICAgICB0aHJvdyBuZXcgRXJyb3IoIkVzdGUgZS1tYWlsIG7Do28gw6kgbyBkYSBhZG1pbmlzdHJhZG9yYSBkbyBjYXTDoWxvZ28uIik7CiAgICAgIH0KICAgICAgc2V0VXNlcihjcmVkLnVzZXIpOwogICAgICBzZXRQYXNzd29yZCgiIik7CiAgICB9IGNhdGNoIChlcnIpIHsKICAgICAgc2V0RXJyb3IoCiAgICAgICAgZXJyLmNvZGUgPT09ICJhdXRoL2ludmFsaWQtY3JlZGVudGlhbCIgfHwKICAgICAgICAgIGVyci5jb2RlID09PSAiYXV0aC93cm9uZy1wYXNzd29yZCIgfHwKICAgICAgICAgIGVyci5jb2RlID09PSAiYXV0aC91c2VyLW5vdC1mb3VuZCIKICAgICAgICAgID8gIkUtbWFpbCBvdSBzZW5oYSBpbmNvcnJldG9zLiIKICAgICAgICAgIDogZXJyLm1lc3NhZ2UgfHwgIk7Do28gY29uc2VndWkgZW50cmFyLiBUZW50ZSBkZSBub3ZvLiIKICAgICAgKTsKICAgIH0gZmluYWxseSB7CiAgICAgIHNldEJ1c3koZmFsc2UpOwogICAgfQogIH0KCiAgaWYgKCFmaXJlYmFzZUNvbmZpZ3VyZWQpIHsKICAgIHJldHVybiAoCiAgICAgIDxkaXYgY2xhc3NOYW1lPSJwYWdlIj4KICAgICAgICA8aGVhZGVyIGNsYXNzTmFtZT0iaGVhZGVyIj4KICAgICAgICAgIDxpbWcgY2xhc3NOYW1lPSJsb2dvIiBzcmM9e0lNQUdFUy5sb2dvfSBhbHQ9IlNvcnJ5IE1vbSIgLz4KICAgICAgICAgIDxkaXYgY2xhc3NOYW1lPSJuZW9uLWxpbmUiIC8+CiAgICAgICAgPC9oZWFkZXI+CiAgICAgICAgPGgxIGNsYXNzTmFtZT0iYnJhbmQtbmFtZSIgc3R5bGU9e3sgdGV4dEFsaWduOiAiY2VudGVyIiB9fT4KICAgICAgICAgIMOBcmVhIGRhIEdpc2VsZQogICAgICAgIDwvaDE+CiAgICAgICAgPGRpdiBjbGFzc05hbWU9ImVycm9yIj4KICAgICAgICAgIDxzdHJvbmc+TyBsb2dpbiBhaW5kYSBuw6NvIGVzdMOhIGF0aXZvLjwvc3Ryb25nPgogICAgICAgICAgPGJyIC8+CiAgICAgICAgICBGYWx0YSBjcmlhciBvIHByb2pldG8gbm8gRmlyZWJhc2UgKGdyYXR1aXRvKSBlIHByZWVuY2hlciBvIGFycXVpdm8KICAgICAgICAgIC5lbnYgY29tIGFzIGNoYXZlcyBkZWxlIOKAlCB2ZWphIG8gcGFzc28gYSBwYXNzbyBubyBSRUFETUUgZG8KICAgICAgICAgIHJlcG9zaXTDs3Jpby4gRGVwb2lzIGRpc3NvLCBhIEdpc2VsZSBlbnRyYSBhcXVpIGNvbSBvIGUtbWFpbHsiICJ9CiAgICAgICAgICB7QURNSU5fRU1BSUx9IGUgYSBzZW5oYSBkZWxhLCBlIGNvbnNlZ3VlIGVkaXRhciBwcmXDp28sIGZvdG8gZQogICAgICAgICAgcHJvZHV0b3Mgc296aW5oYS4KICAgICAgICA8L2Rpdj4KICAgICAgICA8cCBzdHlsZT17eyB0ZXh0QWxpZ246ICJjZW50ZXIiIH19PgogICAgICAgICAgPGJ1dHRvbiBjbGFzc05hbWU9ImJ0biBidG4tZ2hvc3QiIG9uQ2xpY2s9e29uQmFja30+CiAgICAgICAgICAgIFZvbHRhciBhbyBjYXTDoWxvZ28KICAgICAgICAgIDwvYnV0dG9uPgogICAgICAgIDwvcD4KICAgICAgPC9kaXY+CiAgICApOwogIH0KCiAgaWYgKCF1c2VyKSB7CiAgICByZXR1cm4gKAogICAgICA8ZGl2IGNsYXNzTmFtZT0icGFnZSIgc3R5bGU9e3sgbWF4V2lkdGg6IDUyMCB9fT4KICAgICAgICA8aGVhZGVyIGNsYXNzTmFtZT0iaGVhZGVyIj4KICAgICAgICAgIDxpbWcgY2xhc3NOYW1lPSJsb2dvIiBzcmM9e0lNQUdFUy5sb2dvfSBhbHQ9IlNvcnJ5IE1vbSIgLz4KICAgICAgICAgIDxkaXYgY2xhc3NOYW1lPSJuZW9uLWxpbmUiIC8+CiAgICAgICAgPC9oZWFkZXI+CiAgICAgICAgPGgxIGNsYXNzTmFtZT0iYnJhbmQtbmFtZSIgc3R5bGU9e3sgdGV4dEFsaWduOiAiY2VudGVyIiB9fT4KICAgICAgICAgIMOBcmVhIGRhIEdpc2VsZQogICAgICAgIDwvaDE+CiAgICAgICAgPHAgY2xhc3NOYW1lPSJoZXJvIj5Tw7MgYSBhZG1pbmlzdHJhZG9yYSBlbnRyYSBhcXVpLjwvcD4KICAgICAgICB7ZXJyb3IgPyA8ZGl2IGNsYXNzTmFtZT0iZXJyb3IiPntlcnJvcn08L2Rpdj4gOiBudWxsfQogICAgICAgIDxmb3JtIG9uU3VibWl0PXtkb0xvZ2lufT4KICAgICAgICAgIDxkaXYgY2xhc3NOYW1lPSJmaWVsZCI+CiAgICAgICAgICAgIDxsYWJlbD5FLW1haWw8L2xhYmVsPgogICAgICAgICAgICA8aW5wdXQKICAgICAgICAgICAgICB0eXBlPSJlbWFpbCIKICAgICAgICAgICAgICB2YWx1ZT17ZW1haWx9CiAgICAgICAgICAgICAgb25DaGFuZ2U9eyhlKSA9PiBzZXRFbWFpbChlLnRhcmdldC52YWx1ZSl9CiAgICAgICAgICAgICAgcmVxdWlyZWQKICAgICAgICAgICAgLz4KICAgICAgICAgIDwvZGl2PgogICAgICAgICAgPGRpdiBjbGFzc05hbWU9ImZpZWxkIj4KICAgICAgICAgICAgPGxhYmVsPlNlbmhhPC9sYWJlbD4KICAgICAgICAgICAgPGlucHV0CiAgICAgICAgICAgICAgdHlwZT0icGFzc3dvcmQiCiAgICAgICAgICAgICAgdmFsdWU9e3Bhc3N3b3JkfQogICAgICAgICAgICAgIG9uQ2hhbmdlPXsoZSkgPT4gc2V0UGFzc3dvcmQoZS50YXJnZXQudmFsdWUpfQogICAgICAgICAgICAgIHJlcXVpcmVkCiAgICAgICAgICAgIC8+CiAgICAgICAgICA8L2Rpdj4KICAgICAgICAgIDxidXR0b24gY2xhc3NOYW1lPSJidG4gYnRuLXBpbmsiIHR5cGU9InN1Ym1pdCIgZGlzYWJsZWQ9e2J1c3l9PgogICAgICAgICAgICB7YnVzeSA/ICJFbnRyYW5kby4uLiIgOiAiRW50cmFyIn0KICAgICAgICAgIDwvYnV0dG9uPgogICAgICAgIDwvZm9ybT4KICAgICAgICA8cCBjbGFzc05hbWU9Im5vdGUiIHN0eWxlPXt7IG1hcmdpblRvcDogMTYgfX0+CiAgICAgICAgICBObyBwcmltZWlybyBhY2Vzc28sIHRyb3F1ZSBhIHNlbmhhIHBhZHLDo28gcGVsYSBzdWEgc2VuaGEgbmEgdGVsYQogICAgICAgICAgc2VndWludGUgKOKAnFRyb2NhciBtaW5oYSBzZW5oYeKAnSkuCiAgICAgICAgPC9wPgogICAgICAgIDxwIHN0eWxlPXt7IHRleHRBbGlnbjogImNlbnRlciIsIG1hcmdpblRvcDogMjAgfX0+CiAgICAgICAgICA8YnV0dG9uIGNsYXNzTmFtZT0iYnRuIGJ0bi1naG9zdCIgb25DbGljaz17b25CYWNrfT4KICAgICAgICAgICAgVm9sdGFyIGFvIGNhdMOhbG9nbwogICAgICAgICAgPC9idXR0b24+CiAgICAgICAgPC9wPgogICAgICA8L2Rpdj4KICAgICk7CiAgfQoKICByZXR1cm4gKAogICAgPEFkbWluUGFuZWwgdXNlcj17dXNlcn0gcHJvZHVjdHM9e3Byb2R1Y3RzfSBvbkJhY2s9e29uQmFja30gb25Mb2dvdXQ9eygpID0+IHsgc2lnbk91dChhdXRoKTsgc2V0VXNlcihudWxsKTsgfX0gLz4KICApOwp9CgpmdW5jdGlvbiBBZG1pblBhbmVsKHsgdXNlciwgcHJvZHVjdHMsIG9uQmFjaywgb25Mb2dvdXQgfSkgewogIGNvbnN0IFtlZGl0aW5nLCBzZXRFZGl0aW5nXSA9IHVzZVN0YXRlKG51bGwpOwogIGNvbnN0IFttZXNzYWdlLCBzZXRNZXNzYWdlXSA9IHVzZVN0YXRlKCIiKTsKICBjb25zdCBbZXJyb3IsIHNldEVycm9yXSA9IHVzZVN0YXRlKCIiKTsKICBjb25zdCBbaW1wb3J0VXJsLCBzZXRJbXBvcnRVcmxdID0gdXNlU3RhdGUoIiIpOwogIGNvbnN0IFtidXN5LCBzZXRCdXN5XSA9IHVzZVN0YXRlKGZhbHNlKTsKCiAgYXN5bmMgZnVuY3Rpb24gcnVuKGZuLCBva01zZykgewogICAgc2V0TWVzc2FnZSgiIik7CiAgICBzZXRFcnJvcigiIik7CiAgICBzZXRCdXN5KHRydWUpOwogICAgdHJ5IHsKICAgICAgYXdhaXQgZm4oKTsKICAgICAgaWYgKG9rTXNnKSBzZXRNZXNzYWdlKG9rTXNnKTsKICAgIH0gY2F0Y2ggKGUpIHsKICAgICAgc2V0RXJyb3IoZS5tZXNzYWdlIHx8ICJBbGdvIGRldSBlcnJhZG8uIFRlbnRlIGRlIG5vdm8uIik7CiAgICB9IGZpbmFsbHkgewogICAgICBzZXRCdXN5KGZhbHNlKTsKICAgIH0KICB9CgogIGZ1bmN0aW9uIG5ld1Byb2R1Y3QoKSB7CiAgICBzZXRFZGl0aW5nKHsKICAgICAgaWQ6IGBqb2lhLSR7RGF0ZS5ub3coKX1gLAogICAgICBuYW1lOiAiIiwKICAgICAgY2F0ZWdvcnk6ICJQaWVyY2luZyIsCiAgICAgIGltYWdlOiAiIiwKICAgICAgcHJpY2VDZW50czogbnVsbCwKICAgICAgcGxhY2VtZW50RmVlQ2VudHM6IG51bGwsCiAgICAgIHByb21vVGV4dDogIiIsCiAgICAgIG5vdGVzOiAiIiwKICAgICAgc3BlY3M6IFtdLAogICAgICB2YXJpYW50czogW10sCiAgICAgIHdvcmtQaG90b3M6IFtdLAogICAgICBzb3VyY2VVcmw6ICIiLAogICAgICBvcmRlcjogRGF0ZS5ub3coKSwKICAgIH0pOwogIH0KCiAgYXN5bmMgZnVuY3Rpb24gZG9JbXBvcnQoKSB7CiAgICBpZiAoIWltcG9ydFVybC50cmltKCkpIHJldHVybjsKICAgIGF3YWl0IHJ1bihhc3luYyAoKSA9PiB7CiAgICAgIGNvbnN0IGRyYWZ0ID0gYXdhaXQgaW1wb3J0RnJvbVN1cHBsaWVyKGltcG9ydFVybCk7CiAgICAgIHNldEVkaXRpbmcoZHJhZnQpOwogICAgICBzZXRJbXBvcnRVcmwoIiIpOwogICAgfSwgIkpvaWEgaW1wb3J0YWRhIGRvIGZvcm5lY2Vkb3Ig4oCUIHJldmlzZSBvcyBkYWRvcyBlIHNhbHZlLiIpOwogIH0KCiAgcmV0dXJuICgKICAgIDxkaXYgY2xhc3NOYW1lPSJwYWdlIj4KICAgICAgPGRpdiBjbGFzc05hbWU9ImFkbWluLWJhciI+CiAgICAgICAgPGgxIGNsYXNzTmFtZT0iYnJhbmQtbmFtZSIgc3R5bGU9e3sgZm9udFNpemU6IDMwIH19PgogICAgICAgICAgw4FyZWEgZGEgR2lzZWxlCiAgICAgICAgPC9oMT4KICAgICAgICA8ZGl2IHN0eWxlPXt7IGRpc3BsYXk6ICJmbGV4IiwgZ2FwOiA4IH19PgogICAgICAgICAgPGJ1dHRvbiBjbGFzc05hbWU9ImJ0biBidG4tZ2hvc3QgYnRuLXNtIiBvbkNsaWNrPXtvbkJhY2t9PgogICAgICAgICAgICBWZXIgY2F0w6Fsb2dvCiAgICAgICAgICA8L2J1dHRvbj4KICAgICAgICAgIDxidXR0b24gY2xhc3NOYW1lPSJidG4gYnRuLWdob3N0IGJ0bi1zbSIgb25DbGljaz17b25Mb2dvdXR9PgogICAgICAgICAgICBTYWlyCiAgICAgICAgICA8L2J1dHRvbj4KICAgICAgICA8L2Rpdj4KICAgICAgPC9kaXY+CiAgICAgIDxwIGNsYXNzTmFtZT0ibm90ZSI+TG9nYWRhIGNvbW8ge3VzZXIuZW1haWx9LiBBcyBtdWRhbsOnYXMgYXBhcmVjZW0gcGFyYSBhcyBjbGllbnRlcyBuYSBob3JhLjwvcD4KICAgICAge21lc3NhZ2UgPyA8ZGl2IGNsYXNzTmFtZT0ib2siPnttZXNzYWdlfTwvZGl2PiA6IG51bGx9CiAgICAgIHtlcnJvciA/IDxkaXYgY2xhc3NOYW1lPSJlcnJvciI+e2Vycm9yfTwvZGl2PiA6IG51bGx9CgogICAgICA8Q2hhbmdlUGFzc3dvcmQgdXNlcj17dXNlcn0gLz4KCiAgICAgIDxoMiBjbGFzc05hbWU9InNlY3Rpb24tdGl0bGUiPkltcG9ydGFyIGRvIGZvcm5lY2Vkb3I8L2gyPgogICAgICA8cCBjbGFzc05hbWU9Im5vdGUiPgogICAgICAgIENvbGUgbyBsaW5rIGRlIHVtIHByb2R1dG8gZGEgSW5maW5pdHkgUGllcmNpbmcgZSBvIGNhdMOhbG9nbyBwdXhhIGZvdG8sCiAgICAgICAgZXNwZWNpZmljYcOnw7VlcyBlIHZhcmlhw6fDtWVzLiBPIHByZcOnbyBkbyBmb3JuZWNlZG9yIMOpIHPDsyByZWZlcsOqbmNpYSDigJQgbwogICAgICAgIHByZcOnbyBkYSBjbGllbnRlIMOpIG8gcXVlIHZvY8OqIGRlZmluaXIgYWJhaXhvLgogICAgICA8L3A+CiAgICAgIDxkaXYgc3R5bGU9e3sgZGlzcGxheTogImZsZXgiLCBnYXA6IDggfX0+CiAgICAgICAgPGlucHV0CiAgICAgICAgICBwbGFjZWhvbGRlcj0iaHR0cHM6Ly93d3cuaW5maW5pdHlwaWVyY2luZy5jb20uYnIvcHJvZHVjdHMvLi4uIgogICAgICAgICAgdmFsdWU9e2ltcG9ydFVybH0KICAgICAgICAgIG9uQ2hhbmdlPXsoZSkgPT4gc2V0SW1wb3J0VXJsKGUudGFyZ2V0LnZhbHVlKX0KICAgICAgICAvPgogICAgICAgIDxidXR0b24gY2xhc3NOYW1lPSJidG4gYnRuLXBpbmsgYnRuLXNtIiBvbkNsaWNrPXtkb0ltcG9ydH0gZGlzYWJsZWQ9e2J1c3l9PgogICAgICAgICAgSW1wb3J0YXIKICAgICAgICA8L2J1dHRvbj4KICAgICAgPC9kaXY+CgogICAgICA8ZGl2IGNsYXNzTmFtZT0iYWRtaW4tYmFyIj4KICAgICAgICA8aDIgY2xhc3NOYW1lPSJzZWN0aW9uLXRpdGxlIiBzdHlsZT17eyBtYXJnaW46IDAgfX0+CiAgICAgICAgICBQcm9kdXRvcyAoe3Byb2R1Y3RzLmxlbmd0aH0pCiAgICAgICAgPC9oMj4KICAgICAgICA8ZGl2IHN0eWxlPXt7IGRpc3BsYXk6ICJmbGV4IiwgZ2FwOiA4LCBmbGV4V3JhcDogIndyYXAiIH19PgogICAgICAgICAgPGJ1dHRvbgogICAgICAgICAgICBjbGFzc05hbWU9ImJ0biBidG4tZ2hvc3QgYnRuLXNtIgogICAgICAgICAgICBkaXNhYmxlZD17YnVzeX0KICAgICAgICAgICAgb25DbGljaz17KCkgPT4KICAgICAgICAgICAgICBydW4oc2VlZEZpcmVzdG9yZSwgIkFzIDEwIGpvaWFzIGluaWNpYWlzIGZvcmFtIGNhcnJlZ2FkYXMuIikKICAgICAgICAgICAgfQogICAgICAgICAgPgogICAgICAgICAgICBDYXJyZWdhciBhcyAxMCBqb2lhcyBpbmljaWFpcwogICAgICAgICAgPC9idXR0b24+CiAgICAgICAgICA8YnV0dG9uIGNsYXNzTmFtZT0iYnRuIGJ0bi1waW5rIGJ0bi1zbSIgb25DbGljaz17bmV3UHJvZHVjdH0+CiAgICAgICAgICAgICsgTm92YSBqb2lhCiAgICAgICAgICA8L2J1dHRvbj4KICAgICAgICA8L2Rpdj4KICAgICAgPC9kaXY+CgogICAgICA8ZGl2IGNsYXNzTmFtZT0iYWRtaW4tbGlzdCI+CiAgICAgICAge3Byb2R1Y3RzLm1hcCgocCkgPT4gKAogICAgICAgICAgPGRpdiBjbGFzc05hbWU9ImFkbWluLWl0ZW0iIGtleT17cC5pZH0+CiAgICAgICAgICAgIHtwLmltYWdlID8gPGltZyBzcmM9e3AuaW1hZ2V9IGFsdD17cC5uYW1lfSAvPiA6IG51bGx9CiAgICAgICAgICAgIDxkaXYgY2xhc3NOYW1lPSJncm93Ij4KICAgICAgICAgICAgICA8c3Ryb25nPntwLm5hbWV9PC9zdHJvbmc+CiAgICAgICAgICAgICAgPGRpdiBjbGFzc05hbWU9Im5vdGUiPgogICAgICAgICAgICAgICAge3AuY2F0ZWdvcnl9IOKAoiB7Zm9ybWF0UHJpY2UocC5wcmljZUNlbnRzKX0KICAgICAgICAgICAgICAgIHtwLndvcmtQaG90b3M/Lmxlbmd0aCA/IGAg4oCiICR7cC53b3JrUGhvdG9zLmxlbmd0aH0gZm90byhzKSBkZSB0cmFiYWxob2AgOiAiIn0KICAgICAgICAgICAgICA8L2Rpdj4KICAgICAgICAgICAgPC9kaXY+CiAgICAgICAgICAgIDxidXR0b24gY2xhc3NOYW1lPSJidG4gYnRuLWdob3N0IGJ0bi1zbSIgb25DbGljaz17KCkgPT4gc2V0RWRpdGluZyh7IC4uLnAgfSl9PgogICAgICAgICAgICAgIEVkaXRhcgogICAgICAgICAgICA8L2J1dHRvbj4KICAgICAgICAgICAgPGJ1dHRvbgogICAgICAgICAgICAgIGNsYXNzTmFtZT0iYnRuIGJ0bi1naG9zdCBidG4tc20iCiAgICAgICAgICAgICAgZGlzYWJsZWQ9e2J1c3l9CiAgICAgICAgICAgICAgb25DbGljaz17KCkgPT4gewogICAgICAgICAgICAgICAgaWYgKHdpbmRvdy5jb25maXJtKGBFeGNsdWlyICIke3AubmFtZX0iIGRvIGNhdMOhbG9nbz9gKSkgewogICAgICAgICAgICAgICAgICBydW4oKCkgPT4gcmVtb3ZlUHJvZHVjdChwLmlkKSwgYCIke3AubmFtZX0iIGV4Y2x1w61kYS5gKTsKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICB9fQogICAgICAgICAgICA+CiAgICAgICAgICAgICAgRXhjbHVpcgogICAgICAgICAgICA8L2J1dHRvbj4KICAgICAgICAgIDwvZGl2PgogICAgICAgICkpfQogICAgICA8L2Rpdj4KCiAgICAgIHtlZGl0aW5nID8gKAogICAgICAgIDxQcm9kdWN0Rm9ybQogICAgICAgICAgcHJvZHVjdD17ZWRpdGluZ30KICAgICAgICAgIG9uQ2xvc2U9eygpID0+IHNldEVkaXRpbmcobnVsbCl9CiAgICAgICAgICBvblNhdmVkPXsoc2F2ZWQpID0+IHsKICAgICAgICAgICAgc2V0RWRpdGluZyhudWxsKTsKICAgICAgICAgICAgc2V0TWVzc2FnZShgIiR7c2F2ZWQubmFtZX0iIHNhbHZhLmApOwogICAgICAgICAgfX0KICAgICAgICAgIG9uRXJyb3I9e3NldEVycm9yfQogICAgICAgIC8+CiAgICAgICkgOiBudWxsfQogICAgPC9kaXY+CiAgKTsKfQoKZnVuY3Rpb24gQ2hhbmdlUGFzc3dvcmQoeyB1c2VyIH0pIHsKICBjb25zdCBbY3VycmVudCwgc2V0Q3VycmVudF0gPSB1c2VTdGF0ZSgiIik7CiAgY29uc3QgW25leHQsIHNldE5leHRdID0gdXNlU3RhdGUoIiIpOwogIGNvbnN0IFttc2csIHNldE1zZ10gPSB1c2VTdGF0ZSgiIik7CiAgY29uc3QgW2Vyciwgc2V0RXJyXSA9IHVzZVN0YXRlKCIiKTsKCiAgYXN5bmMgZnVuY3Rpb24gY2hhbmdlKGUpIHsKICAgIGUucHJldmVudERlZmF1bHQoKTsKICAgIHNldE1zZygiIik7CiAgICBzZXRFcnIoIiIpOwogICAgdHJ5IHsKICAgICAgY29uc3QgY3JlZCA9IEVtYWlsQXV0aFByb3ZpZGVyLmNyZWRlbnRpYWwodXNlci5lbWFpbCwgY3VycmVudCk7CiAgICAgIGF3YWl0IHJlYXV0aGVudGljYXRlV2l0aENyZWRlbnRpYWwodXNlciwgY3JlZCk7CiAgICAgIGF3YWl0IHVwZGF0ZVBhc3N3b3JkKHVzZXIsIG5leHQpOwogICAgICBzZXRNc2coIlNlbmhhIHRyb2NhZGEgY29tIHN1Y2Vzc28uIik7CiAgICAgIHNldEN1cnJlbnQoIiIpOwogICAgICBzZXROZXh0KCIiKTsKICAgIH0gY2F0Y2ggewogICAgICBzZXRFcnIoIk7Do28gY29uc2VndWkgdHJvY2FyIGEgc2VuaGEuIENvbmZpcmEgYSBzZW5oYSBhdHVhbC4iKTsKICAgIH0KICB9CgogIHJldHVybiAoCiAgICA8ZGV0YWlscyBzdHlsZT17eyBiYWNrZ3JvdW5kOiAidmFyKC0tcGFuZWwpIiwgYm9yZGVyOiAiMXB4IHNvbGlkIHZhcigtLWxpbmUpIiwgYm9yZGVyUmFkaXVzOiAxMiwgcGFkZGluZzogIjEycHggMTZweCIsIG1hcmdpbjogIjEycHggMCIgfX0+CiAgICAgIDxzdW1tYXJ5IHN0eWxlPXt7IGN1cnNvcjogInBvaW50ZXIiLCBmb250V2VpZ2h0OiA3MDAgfX0+VHJvY2FyIG1pbmhhIHNlbmhhPC9zdW1tYXJ5PgogICAgICB7bXNnID8gPGRpdiBjbGFzc05hbWU9Im9rIj57bXNnfTwvZGl2PiA6IG51bGx9CiAgICAgIHtlcnIgPyA8ZGl2IGNsYXNzTmFtZT0iZXJyb3IiPntlcnJ9PC9kaXY+IDogbnVsbH0KICAgICAgPGZvcm0gb25TdWJtaXQ9e2NoYW5nZX0gc3R5bGU9e3sgbWFyZ2luVG9wOiAxMiB9fT4KICAgICAgICA8ZGl2IGNsYXNzTmFtZT0iZmllbGQiPgogICAgICAgICAgPGxhYmVsPlNlbmhhIGF0dWFsPC9sYWJlbD4KICAgICAgICAgIDxpbnB1dCB0eXBlPSJwYXNzd29yZCIgdmFsdWU9e2N1cnJlbnR9IG9uQ2hhbmdlPXsoZSkgPT4gc2V0Q3VycmVudChlLnRhcmdldC52YWx1ZSl9IHJlcXVpcmVkIC8+CiAgICAgICAgPC9kaXY+CiAgICAgICAgPGRpdiBjbGFzc05hbWU9ImZpZWxkIj4KICAgICAgICAgIDxsYWJlbD5Ob3ZhIHNlbmhhIChtw61uaW1vIDYgY2FyYWN0ZXJlcyk8L2xhYmVsPgogICAgICAgICAgPGlucHV0IHR5cGU9InBhc3N3b3JkIiB2YWx1ZT17bmV4dH0gb25DaGFuZ2U9eyhlKSA9PiBzZXROZXh0KGUudGFyZ2V0LnZhbHVlKX0gcmVxdWlyZWQgbWluTGVuZ3RoPXs2fSAvPgogICAgICAgIDwvZGl2PgogICAgICAgIDxidXR0b24gY2xhc3NOYW1lPSJidG4gYnRuLXBpbmsgYnRuLXNtIiB0eXBlPSJzdWJtaXQiPlRyb2NhciBzZW5oYTwvYnV0dG9uPgogICAgICA8L2Zvcm0+CiAgICA8L2RldGFpbHM+CiAgKTsKfQoKZnVuY3Rpb24gUHJvZHVjdEZvcm0oeyBwcm9kdWN0LCBvbkNsb3NlLCBvblNhdmVkLCBvbkVycm9yIH0pIHsKICBjb25zdCBbZm9ybSwgc2V0Rm9ybV0gPSB1c2VTdGF0ZSh7CiAgICAuLi5wcm9kdWN0LAogICAgcHJpY2VSZWFpczoKICAgICAgcHJvZHVjdC5wcmljZUNlbnRzID09PSBudWxsIHx8IHByb2R1Y3QucHJpY2VDZW50cyA9PT0gdW5kZWZpbmVkCiAgICAgICAgPyAiIgogICAgICAgIDogKHByb2R1Y3QucHJpY2VDZW50cyAvIDEwMCkudG9GaXhlZCgyKS5yZXBsYWNlKCIuIiwgIiwiKSwKICAgIHBsYWNlbWVudFJlYWlzOgogICAgICBwcm9kdWN0LnBsYWNlbWVudEZlZUNlbnRzID09PSBudWxsIHx8IHByb2R1Y3QucGxhY2VtZW50RmVlQ2VudHMgPT09IHVuZGVmaW5lZAogICAgICAgID8gIiIKICAgICAgICA6IChwcm9kdWN0LnBsYWNlbWVudEZlZUNlbnRzIC8gMTAwKS50b0ZpeGVkKDIpLnJlcGxhY2UoIi4iLCAiLCIpLAogICAgc3BlY3NUZXh0OiAocHJvZHVjdC5zcGVjcyB8fCBbXSkuam9pbigiXG4iKSwKICB9KTsKICBjb25zdCBbYnVzeSwgc2V0QnVzeV0gPSB1c2VTdGF0ZShmYWxzZSk7CgogIGZ1bmN0aW9uIHNldChrZXksIHZhbHVlKSB7CiAgICBzZXRGb3JtKChmKSA9PiAoeyAuLi5mLCBba2V5XTogdmFsdWUgfSkpOwogIH0KCiAgZnVuY3Rpb24gcGFyc2VSZWFpcyh0ZXh0KSB7CiAgICBpZiAoIXRleHQudHJpbSgpKSByZXR1cm4gbnVsbDsKICAgIGNvbnN0IHZhbHVlID0gTnVtYmVyKHRleHQucmVwbGFjZSgvXC4vZywgIiIpLnJlcGxhY2UoIiwiLCAiLiIpKTsKICAgIGlmIChOdW1iZXIuaXNOYU4odmFsdWUpKSByZXR1cm4gbnVsbDsKICAgIHJldHVybiBNYXRoLnJvdW5kKHZhbHVlICogMTAwKTsKICB9CgogIGFzeW5jIGZ1bmN0aW9uIHNhdmUoKSB7CiAgICBzZXRCdXN5KHRydWUpOwogICAgdHJ5IHsKICAgICAgY29uc3QgdG9TYXZlID0gewogICAgICAgIC4uLmZvcm0sCiAgICAgICAgcHJpY2VDZW50czogcGFyc2VSZWFpcyhmb3JtLnByaWNlUmVhaXMpLAogICAgICAgIHBsYWNlbWVudEZlZUNlbnRzOiBwYXJzZVJlYWlzKGZvcm0ucGxhY2VtZW50UmVhaXMpLAogICAgICAgIHNwZWNzOiBmb3JtLnNwZWNzVGV4dC5zcGxpdCgiXG4iKS5tYXAoKHMpID0+IHMudHJpbSgpKS5maWx0ZXIoQm9vbGVhbiksCiAgICAgIH07CiAgICAgIGRlbGV0ZSB0b1NhdmUucHJpY2VSZWFpczsKICAgICAgZGVsZXRlIHRvU2F2ZS5wbGFjZW1lbnRSZWFpczsKICAgICAgZGVsZXRlIHRvU2F2ZS5zcGVjc1RleHQ7CiAgICAgIGF3YWl0IHNhdmVQcm9kdWN0KHRvU2F2ZSk7CiAgICAgIG9uU2F2ZWQodG9TYXZlKTsKICAgIH0gY2F0Y2ggKGUpIHsKICAgICAgb25FcnJvcihlLm1lc3NhZ2UgfHwgIk7Do28gY29uc2VndWkgc2FsdmFyLiIpOwogICAgfSBmaW5hbGx5IHsKICAgICAgc2V0QnVzeShmYWxzZSk7CiAgICB9CiAgfQoKICBhc3luYyBmdW5jdGlvbiBwaWNrTWFpblBob3RvKGZpbGUpIHsKICAgIGlmICghZmlsZSkgcmV0dXJuOwogICAgdHJ5IHsKICAgICAgY29uc3QgdXJsID0gc3RvcmFnZQogICAgICAgID8gYXdhaXQgdXBsb2FkUHJvZHVjdEltYWdlKGZvcm0uaWQsIGZpbGUsICJtYWluIikKICAgICAgICA6IGF3YWl0IGZpbGVUb0RhdGFVcmwoZmlsZSk7CiAgICAgIHNldCgiaW1hZ2UiLCB1cmwpOwogICAgfSBjYXRjaCAoZSkgewogICAgICBvbkVycm9yKCJOw6NvIGNvbnNlZ3VpIGVudmlhciBhIGZvdG86ICIgKyBlLm1lc3NhZ2UpOwogICAgfQogIH0KCiAgYXN5bmMgZnVuY3Rpb24gYWRkV29ya1Bob3RvKGZpbGUpIHsKICAgIGlmICghZmlsZSkgcmV0dXJuOwogICAgaWYgKChmb3JtLndvcmtQaG90b3MgfHwgW10pLmxlbmd0aCA+PSA0KSB7CiAgICAgIG9uRXJyb3IoIkNhZGEgam9pYSBhY2VpdGEgbm8gbcOheGltbyA0IGZvdG9zIGRlIHRyYWJhbGhvLiIpOwogICAgICByZXR1cm47CiAgICB9CiAgICB0cnkgewogICAgICBjb25zdCB1cmwgPSBzdG9yYWdlCiAgICAgICAgPyBhd2FpdCB1cGxvYWRQcm9kdWN0SW1hZ2UoZm9ybS5pZCwgZmlsZSwgIndvcmsiKQogICAgICAgIDogYXdhaXQgZmlsZVRvRGF0YVVybChmaWxlKTsKICAgICAgc2V0KCJ3b3JrUGhvdG9zIiwgWy4uLihmb3JtLndvcmtQaG90b3MgfHwgW10pLCB1cmxdKTsKICAgIH0gY2F0Y2ggKGUpIHsKICAgICAgb25FcnJvcigiTsOjbyBjb25zZWd1aSBlbnZpYXIgYSBmb3RvOiAiICsgZS5tZXNzYWdlKTsKICAgIH0KICB9CgogIHJldHVybiAoCiAgICA8ZGl2IGNsYXNzTmFtZT0ibW9kYWwtYmFja2Ryb3AiIG9uQ2xpY2s9e29uQ2xvc2V9PgogICAgICA8ZGl2IGNsYXNzTmFtZT0ibW9kYWwiIG9uQ2xpY2s9eyhlKSA9PiBlLnN0b3BQcm9wYWdhdGlvbigpfT4KICAgICAgICA8ZGl2IGNsYXNzTmFtZT0ibW9kYWwtYm9keSI+CiAgICAgICAgICA8aDI+e2Zvcm0ubmFtZSB8fCAiTm92YSBqb2lhIn08L2gyPgogICAgICAgICAgPGRpdiBjbGFzc05hbWU9ImZvcm0tZ3JpZCI+CiAgICAgICAgICAgIDxkaXYgY2xhc3NOYW1lPSJmaWVsZCI+CiAgICAgICAgICAgICAgPGxhYmVsPk5vbWUgZGEgam9pYTwvbGFiZWw+CiAgICAgICAgICAgICAgPGlucHV0IHZhbHVlPXtmb3JtLm5hbWV9IG9uQ2hhbmdlPXsoZSkgPT4gc2V0KCJuYW1lIiwgZS50YXJnZXQudmFsdWUpfSAvPgogICAgICAgICAgICA8L2Rpdj4KICAgICAgICAgICAgPGRpdiBjbGFzc05hbWU9ImZpZWxkIj4KICAgICAgICAgICAgICA8bGFiZWw+Q2F0ZWdvcmlhPC9sYWJlbD4KICAgICAgICAgICAgICA8aW5wdXQgdmFsdWU9e2Zvcm0uY2F0ZWdvcnl9IG9uQ2hhbmdlPXsoZSkgPT4gc2V0KCJjYXRlZ29yeSIsIGUudGFyZ2V0LnZhbHVlKX0gLz4KICAgICAgICAgICAgPC9kaXY+CiAgICAgICAgICAgIDxkaXYgY2xhc3NOYW1lPSJmaWVsZCI+CiAgICAgICAgICAgICAgPGxhYmVsPlByZcOnbyBkYSBjbGllbnRlIChSJCkg4oCUIHZhemlvID0g4oCcUHJlw6dvIHNvYiBjb25zdWx0YeKAnTwvbGFiZWw+CiAgICAgICAgICAgICAgPGlucHV0IHZhbHVlPXtmb3JtLnByaWNlUmVhaXN9IG9uQ2hhbmdlPXsoZSkgPT4gc2V0KCJwcmljZVJlYWlzIiwgZS50YXJnZXQudmFsdWUpfSBwbGFjZWhvbGRlcj0iRXguOiA0OSw5MCIgLz4KICAgICAgICAgICAgPC9kaXY+CiAgICAgICAgICAgIDxkaXYgY2xhc3NOYW1lPSJmaWVsZCI+CiAgICAgICAgICAgICAgPGxhYmVsPlRheGEgZGUgY29sb2Nhw6fDo28gKFIkKSDigJQgb3BjaW9uYWw8L2xhYmVsPgogICAgICAgICAgICAgIDxpbnB1dCB2YWx1ZT17Zm9ybS5wbGFjZW1lbnRSZWFpc30gb25DaGFuZ2U9eyhlKSA9PiBzZXQoInBsYWNlbWVudFJlYWlzIiwgZS50YXJnZXQudmFsdWUpfSBwbGFjZWhvbGRlcj0iRXguOiAyMCwwMCIgLz4KICAgICAgICAgICAgPC9kaXY+CiAgICAgICAgICAgIDxkaXYgY2xhc3NOYW1lPSJmaWVsZCBmdWxsIj4KICAgICAgICAgICAgICA8bGFiZWw+UHJvbW/Dp8OjbyDigJQgb3BjaW9uYWw8L2xhYmVsPgogICAgICAgICAgICAgIDxpbnB1dCB2YWx1ZT17Zm9ybS5wcm9tb1RleHQgfHwgIiJ9IG9uQ2hhbmdlPXsoZSkgPT4gc2V0KCJwcm9tb1RleHQiLCBlLnRhcmdldC52YWx1ZSl9IHBsYWNlaG9sZGVyPSJFeC46IDEwJSBvZmYgbmVzdGEgc2VtYW5hIiAvPgogICAgICAgICAgICA8L2Rpdj4KICAgICAgICAgICAgPGRpdiBjbGFzc05hbWU9ImZpZWxkIGZ1bGwiPgogICAgICAgICAgICAgIDxsYWJlbD5PYnNlcnZhw6fDtWVzIOKAlCBvcGNpb25hbDwvbGFiZWw+CiAgICAgICAgICAgICAgPHRleHRhcmVhIHJvd3M9ezJ9IHZhbHVlPXtmb3JtLm5vdGVzIHx8ICIifSBvbkNoYW5nZT17KGUpID0+IHNldCgibm90ZXMiLCBlLnRhcmdldC52YWx1ZSl9IC8+CiAgICAgICAgICAgIDwvZGl2PgogICAgICAgICAgICA8ZGl2IGNsYXNzTmFtZT0iZmllbGQgZnVsbCI+CiAgICAgICAgICAgICAgPGxhYmVsPkVzcGVjaWZpY2HDp8O1ZXMg4oCUIHVtYSBwb3IgbGluaGE8L2xhYmVsPgogICAgICAgICAgICAgIDx0ZXh0YXJlYSByb3dzPXs1fSB2YWx1ZT17Zm9ybS5zcGVjc1RleHR9IG9uQ2hhbmdlPXsoZSkgPT4gc2V0KCJzcGVjc1RleHQiLCBlLnRhcmdldC52YWx1ZSl9IC8+CiAgICAgICAgICAgIDwvZGl2PgogICAgICAgICAgPC9kaXY+CgogICAgICAgICAgPGgzIGNsYXNzTmFtZT0ic2VjdGlvbi10aXRsZSI+Rm90byBkbyBwcm9kdXRvIChwcmluY2lwYWwpPC9oMz4KICAgICAgICAgIHtmb3JtLmltYWdlID8gKAogICAgICAgICAgICA8aW1nIHNyYz17Zm9ybS5pbWFnZX0gYWx0PSJGb3RvIGRvIHByb2R1dG8iIHN0eWxlPXt7IHdpZHRoOiAxNjAsIGhlaWdodDogMTYwLCBvYmplY3RGaXQ6ICJjb3ZlciIsIGJvcmRlclJhZGl1czogMTIsIGJvcmRlcjogIjFweCBzb2xpZCB2YXIoLS1saW5lKSIgfX0gLz4KICAgICAgICAgICkgOiAoCiAgICAgICAgICAgIDxwIGNsYXNzTmFtZT0ibm90ZSI+U2VtIGZvdG8gZG8gcHJvZHV0byBhaW5kYS48L3A+CiAgICAgICAgICApfQogICAgICAgICAgPGRpdiBzdHlsZT17eyBtYXJnaW5Ub3A6IDEwIH19PgogICAgICAgICAgICA8bGFiZWwgY2xhc3NOYW1lPSJidG4gYnRuLWdob3N0IGJ0bi1zbSIgc3R5bGU9e3sgZGlzcGxheTogImlubGluZS1ibG9jayIgfX0+CiAgICAgICAgICAgICAgVHJvY2FyIGZvdG8gZG8gcHJvZHV0bwogICAgICAgICAgICAgIDxpbnB1dCB0eXBlPSJmaWxlIiBhY2NlcHQ9ImltYWdlLyoiIHN0eWxlPXt7IGRpc3BsYXk6ICJub25lIiB9fSBvbkNoYW5nZT17KGUpID0+IHBpY2tNYWluUGhvdG8oZS50YXJnZXQuZmlsZXNbMF0pfSAvPgogICAgICAgICAgICA8L2xhYmVsPgogICAgICAgICAgPC9kaXY+CgogICAgICAgICAgPGgzIGNsYXNzTmFtZT0ic2VjdGlvbi10aXRsZSI+CiAgICAgICAgICAgIEZvdG9zIGRvcyBzZXVzIHRyYWJhbGhvcyBjb20gZXN0YSBqb2lhIChhdMOpIDQpCiAgICAgICAgICA8L2gzPgogICAgICAgICAgPGRpdiBjbGFzc05hbWU9IndvcmstZ3JpZCI+CiAgICAgICAgICAgIHsoZm9ybS53b3JrUGhvdG9zIHx8IFtdKS5tYXAoKHVybCwgaSkgPT4gKAogICAgICAgICAgICAgIDxkaXYga2V5PXtpfSBzdHlsZT17eyBwb3NpdGlvbjogInJlbGF0aXZlIiB9fT4KICAgICAgICAgICAgICAgIDxpbWcgc3JjPXt1cmx9IGFsdD17YFRyYWJhbGhvICR7aSArIDF9YH0gLz4KICAgICAgICAgICAgICAgIDxidXR0b24KICAgICAgICAgICAgICAgICAgY2xhc3NOYW1lPSJidG4gYnRuLWdob3N0IGJ0bi1zbSIKICAgICAgICAgICAgICAgICAgc3R5bGU9e3sgbWFyZ2luVG9wOiA2IH19CiAgICAgICAgICAgICAgICAgIG9uQ2xpY2s9eygpID0+CiAgICAgICAgICAgICAgICAgICAgc2V0KCJ3b3JrUGhvdG9zIiwgZm9ybS53b3JrUGhvdG9zLmZpbHRlcigoXywgaikgPT4gaiAhPT0gaSkpCiAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgID4KICAgICAgICAgICAgICAgICAgUmVtb3ZlcgogICAgICAgICAgICAgICAgPC9idXR0b24+CiAgICAgICAgICAgICAgPC9kaXY+CiAgICAgICAgICAgICkpfQogICAgICAgICAgPC9kaXY+CiAgICAgICAgICB7KGZvcm0ud29ya1Bob3RvcyB8fCBbXSkubGVuZ3RoIDwgNCA/ICgKICAgICAgICAgICAgPGRpdiBzdHlsZT17eyBtYXJnaW5Ub3A6IDEwIH19PgogICAgICAgICAgICAgIDxsYWJlbCBjbGFzc05hbWU9ImJ0biBidG4tZ2hvc3QgYnRuLXNtIiBzdHlsZT17eyBkaXNwbGF5OiAiaW5saW5lLWJsb2NrIiB9fT4KICAgICAgICAgICAgICAgICsgQWRpY2lvbmFyIGZvdG8gZGUgdHJhYmFsaG8KICAgICAgICAgICAgICAgIDxpbnB1dCB0eXBlPSJmaWxlIiBhY2NlcHQ9ImltYWdlLyoiIHN0eWxlPXt7IGRpc3BsYXk6ICJub25lIiB9fSBvbkNoYW5nZT17KGUpID0+IGFkZFdvcmtQaG90byhlLnRhcmdldC5maWxlc1swXSl9IC8+CiAgICAgICAgICAgICAgPC9sYWJlbD4KICAgICAgICAgICAgPC9kaXY+CiAgICAgICAgICApIDogbnVsbH0KCiAgICAgICAgICA8ZGl2IGNsYXNzTmFtZT0ibW9kYWwtYWN0aW9ucyI+CiAgICAgICAgICAgIDxidXR0b24gY2xhc3NOYW1lPSJidG4gYnRuLXBpbmsiIG9uQ2xpY2s9e3NhdmV9IGRpc2FibGVkPXtidXN5fT4KICAgICAgICAgICAgICB7YnVzeSA/ICJTYWx2YW5kby4uLiIgOiAiU2FsdmFyIGpvaWEifQogICAgICAgICAgICA8L2J1dHRvbj4KICAgICAgICAgICAgPGJ1dHRvbiBjbGFzc05hbWU9ImJ0biBidG4tZ2hvc3QiIG9uQ2xpY2s9e29uQ2xvc2V9PgogICAgICAgICAgICAgIENhbmNlbGFyCiAgICAgICAgICAgIDwvYnV0dG9uPgogICAgICAgICAgPC9kaXY+CiAgICAgICAgPC9kaXY+CiAgICAgIDwvZGl2PgogICAgPC9kaXY+CiAgKTsKfQo=
+import { useState } from "react";
+import {
+  signInWithEmailAndPassword,
+  signOut,
+  updatePassword,
+  EmailAuthProvider,
+  reauthenticateWithCredential,
+} from "firebase/auth";
+import { auth, firebaseConfigured, storage } from "../firebase/config";
+import {
+  saveProduct,
+  removeProduct,
+  seedFirestore,
+  uploadProductImage,
+  fileToDataUrl,
+  importFromSupplier,
+} from "../firebase/catalog";
+import { ADMIN_EMAIL, SEED_PRODUCTS, formatPrice } from "../data/seed";
+import { IMAGES } from "../data/images";
+
+// Área da Gisele: só ela entra, com e-mail e senha. Sem Firebase
+// configurado, mostra o passo a passo de ativação em vez do login.
+export default function Admin({ products, onBack }) {
+  const [user, setUser] = useState(null);
+  const [email, setEmail] = useState(ADMIN_EMAIL);
+  const [password, setPassword] = useState("");
+  const [error, setError] = useState("");
+  const [busy, setBusy] = useState(false);
+
+  async function doLogin(e) {
+    e.preventDefault();
+    setError("");
+    setBusy(true);
+    try {
+      const cred = await signInWithEmailAndPassword(auth, email.trim(), password);
+      if (cred.user.email !== ADMIN_EMAIL) {
+        await signOut(auth);
+        throw new Error("Este e-mail não é o da administradora do catálogo.");
+      }
+      setUser(cred.user);
+      setPassword("");
+    } catch (err) {
+      setError(
+        err.code === "auth/invalid-credential" ||
+          err.code === "auth/wrong-password" ||
+          err.code === "auth/user-not-found"
+          ? "E-mail ou senha incorretos."
+          : err.message || "Não consegui entrar. Tente de novo."
+      );
+    } finally {
+      setBusy(false);
+    }
+  }
+
+  if (!firebaseConfigured) {
+    return (
+      <div className="page">
+        <header className="header">
+          <img className="logo" src={IMAGES.logo} alt="Sorry Mom" />
+          <div className="neon-line" />
+        </header>
+        <h1 className="brand-name" style={{ textAlign: "center" }}>
+          Área da Gisele
+        </h1>
+        <div className="error">
+          <strong>O login ainda não está ativo.</strong>
+          <br />
+          Falta criar o projeto no Firebase (gratuito) e preencher o arquivo
+          .env com as chaves dele — veja o passo a passo no README do
+          repositório. Depois disso, a Gisele entra aqui com o e-mail{" "}
+          {ADMIN_EMAIL} e a senha dela, e consegue editar preço, foto e
+          produtos sozinha.
+        </div>
+        <p style={{ textAlign: "center" }}>
+          <button className="btn btn-ghost" onClick={onBack}>
+            Voltar ao catálogo
+          </button>
+        </p>
+      </div>
+    );
+  }
+
+  if (!user) {
+    return (
+      <div className="page" style={{ maxWidth: 520 }}>
+        <header className="header">
+          <img className="logo" src={IMAGES.logo} alt="Sorry Mom" />
+          <div className="neon-line" />
+        </header>
+        <h1 className="brand-name" style={{ textAlign: "center" }}>
+          Área da Gisele
+        </h1>
+        <p className="hero">Só a administradora entra aqui.</p>
+        {error ? <div className="error">{error}</div> : null}
+        <form onSubmit={doLogin}>
+          <div className="field">
+            <label>E-mail</label>
+            <input
+              type="email"
+              value={email}
+              onChange={(e) => setEmail(e.target.value)}
+              required
+            />
+          </div>
+          <div className="field">
+            <label>Senha</label>
+            <input
+              type="password"
+              value={password}
+              onChange={(e) => setPassword(e.target.value)}
+              required
+            />
+          </div>
+          <button className="btn btn-pink" type="submit" disabled={busy}>
+            {busy ? "Entrando..." : "Entrar"}
+          </button>
+        </form>
+        <p className="note" style={{ marginTop: 16 }}>
+          No primeiro acesso, troque a senha padrão pela sua senha na tela
+          seguinte (“Trocar minha senha”).
+        </p>
+        <p style={{ textAlign: "center", marginTop: 20 }}>
+          <button className="btn btn-ghost" onClick={onBack}>
+            Voltar ao catálogo
+          </button>
+        </p>
+      </div>
+    );
+  }
+
+  return (
+    <AdminPanel user={user} products={products} onBack={onBack} onLogout={() => { signOut(auth); setUser(null); }} />
+  );
+}
+
+function AdminPanel({ user, products, onBack, onLogout }) {
+  const [editing, setEditing] = useState(null);
+  const [message, setMessage] = useState("");
+  const [error, setError] = useState("");
+  const [importUrl, setImportUrl] = useState("");
+  const [busy, setBusy] = useState(false);
+
+  async function run(fn, okMsg) {
+    setMessage("");
+    setError("");
+    setBusy(true);
+    try {
+      await fn();
+      if (okMsg) setMessage(okMsg);
+    } catch (e) {
+      setError(e.message || "Algo deu errado. Tente de novo.");
+    } finally {
+      setBusy(false);
+    }
+  }
+
+  function newProduct() {
+    setEditing({
+      id: `joia-${Date.now()}`,
+      name: "",
+      category: "Piercing",
+      image: "",
+      priceCents: null,
+      placementFeeCents: null,
+      promoText: "",
+      notes: "",
+      specs: [],
+      variants: [],
+      workPhotos: [],
+      sourceUrl: "",
+      order: Date.now(),
+    });
+  }
+
+  async function doImport() {
+    if (!importUrl.trim()) return;
+    await run(async () => {
+      const draft = await importFromSupplier(importUrl);
+      setEditing(draft);
+      setImportUrl("");
+    }, "Joia importada do fornecedor — revise os dados e salve.");
+  }
+
+  return (
+    <div className="page">
+      <div className="admin-bar">
+        <h1 className="brand-name" style={{ fontSize: 30 }}>
+          Área da Gisele
+        </h1>
+        <div style={{ display: "flex", gap: 8 }}>
+          <button className="btn btn-ghost btn-sm" onClick={onBack}>
+            Ver catálogo
+          </button>
+          <button className="btn btn-ghost btn-sm" onClick={onLogout}>
+            Sair
+          </button>
+        </div>
+      </div>
+      <p className="note">Logada como {user.email}. As mudanças aparecem para as clientes na hora.</p>
+      {message ? <div className="ok">{message}</div> : null}
+      {error ? <div className="error">{error}</div> : null}
+
+      <ChangePassword user={user} />
+
+      <h2 className="section-title">Importar do fornecedor</h2>
+      <p className="note">
+        Cole o link de um produto da Infinity Piercing e o catálogo puxa foto,
+        especificações e variações. O preço do fornecedor é só referência — o
+        preço da cliente é o que você definir abaixo.
+      </p>
+      <div style={{ display: "flex", gap: 8 }}>
+        <input
+          placeholder="https://www.infinitypiercing.com.br/products/..."
+          value={importUrl}
+          onChange={(e) => setImportUrl(e.target.value)}
+        />
+        <button className="btn btn-pink btn-sm" onClick={doImport} disabled={busy}>
+          Importar
+        </button>
+      </div>
+
+      <div className="admin-bar">
+        <h2 className="section-title" style={{ margin: 0 }}>
+          Produtos ({products.length})
+        </h2>
+        <div style={{ display: "flex", gap: 8, flexWrap: "wrap" }}>
+          <button
+            className="btn btn-ghost btn-sm"
+            disabled={busy}
+            onClick={() =>
+              run(seedFirestore, "As 10 joias iniciais foram carregadas.")
+            }
+          >
+            Carregar as 10 joias iniciais
+          </button>
+          <button className="btn btn-pink btn-sm" onClick={newProduct}>
+            + Nova joia
+          </button>
+        </div>
+      </div>
+
+      <div className="admin-list">
+        {products.map((p) => (
+          <div className="admin-item" key={p.id}>
+            {p.image ? <img src={p.image} alt={p.name} /> : null}
+            <div className="grow">
+              <strong>{p.name}</strong>
+              <div className="note">
+                {p.category} • {formatPrice(p.priceCents)}
+                {p.workPhotos?.length ? ` • ${p.workPhotos.length} foto(s) de trabalho` : ""}
+              </div>
+            </div>
+            <button className="btn btn-ghost btn-sm" onClick={() => setEditing({ ...p })}>
+              Editar
+            </button>
+            <button
+              className="btn btn-ghost btn-sm"
+              disabled={busy}
+              onClick={() => {
+                if (window.confirm(`Excluir "${p.name}" do catálogo?`)) {
+                  run(() => removeProduct(p.id), `"${p.name}" excluída.`);
+                }
+              }}
+            >
+              Excluir
+            </button>
+          </div>
+        ))}
+      </div>
+
+      {editing ? (
+        <ProductForm
+          product={editing}
+          onClose={() => setEditing(null)}
+          onSaved={(saved) => {
+            setEditing(null);
+            setMessage(`"${saved.name}" salva.`);
+          }}
+          onError={setError}
+        />
+      ) : null}
+    </div>
+  );
+}
+
+function ChangePassword({ user }) {
+  const [current, setCurrent] = useState("");
+  const [next, setNext] = useState("");
+  const [msg, setMsg] = useState("");
+  const [err, setErr] = useState("");
+
+  async function change(e) {
+    e.preventDefault();
+    setMsg("");
+    setErr("");
+    try {
+      const cred = EmailAuthProvider.credential(user.email, current);
+      await reauthenticateWithCredential(user, cred);
+      await updatePassword(user, next);
+      setMsg("Senha trocada com sucesso.");
+      setCurrent("");
+      setNext("");
+    } catch {
+      setErr("Não consegui trocar a senha. Confira a senha atual.");
+    }
+  }
+
+  return (
+    <details style={{ background: "var(--panel)", border: "1px solid var(--line)", borderRadius: 12, padding: "12px 16px", margin: "12px 0" }}>
+      <summary style={{ cursor: "pointer", fontWeight: 700 }}>Trocar minha senha</summary>
+      {msg ? <div className="ok">{msg}</div> : null}
+      {err ? <div className="error">{err}</div> : null}
+      <form onSubmit={change} style={{ marginTop: 12 }}>
+        <div className="field">
+          <label>Senha atual</label>
+          <input type="password" value={current} onChange={(e) => setCurrent(e.target.value)} required />
+        </div>
+        <div className="field">
+          <label>Nova senha (mínimo 6 caracteres)</label>
+          <input type="password" value={next} onChange={(e) => setNext(e.target.value)} required minLength={6} />
+        </div>
+        <button className="btn btn-pink btn-sm" type="submit">Trocar senha</button>
+      </form>
+    </details>
+  );
+}
+
+function ProductForm({ product, onClose, onSaved, onError }) {
+  const [form, setForm] = useState({
+    ...product,
+    priceReais:
+      product.priceCents === null || product.priceCents === undefined
+        ? ""
+        : (product.priceCents / 100).toFixed(2).replace(".", ","),
+    placementReais:
+      product.placementFeeCents === null || product.placementFeeCents === undefined
+        ? ""
+        : (product.placementFeeCents / 100).toFixed(2).replace(".", ","),
+    specsText: (product.specs || []).join("\n"),
+  });
+  const [busy, setBusy] = useState(false);
+
+  function set(key, value) {
+    setForm((f) => ({ ...f, [key]: value }));
+  }
+
+  function parseReais(text) {
+    if (!text.trim()) return null;
+    const value = Number(text.replace(/\./g, "").replace(",", "."));
+    if (Number.isNaN(value)) return null;
+    return Math.round(value * 100);
+  }
+
+  async function save() {
+    setBusy(true);
+    try {
+      const toSave = {
+        ...form,
+        priceCents: parseReais(form.priceReais),
+        placementFeeCents: parseReais(form.placementReais),
+        specs: form.specsText.split("\n").map((s) => s.trim()).filter(Boolean),
+      };
+      delete toSave.priceReais;
+      delete toSave.placementReais;
+      delete toSave.specsText;
+      await saveProduct(toSave);
+      onSaved(toSave);
+    } catch (e) {
+      onError(e.message || "Não consegui salvar.");
+    } finally {
+      setBusy(false);
+    }
+  }
+
+  async function pickMainPhoto(file) {
+    if (!file) return;
+    try {
+      const url = storage
+        ? await uploadProductImage(form.id, file, "main")
+        : await fileToDataUrl(file);
+      set("image", url);
+    } catch (e) {
+      onError("Não consegui enviar a foto: " + e.message);
+    }
+  }
+
+  async function addWorkPhoto(file) {
+    if (!file) return;
+    if ((form.workPhotos || []).length >= 4) {
+      onError("Cada joia aceita no máximo 4 fotos de trabalho.");
+      return;
+    }
+    try {
+      const url = storage
+        ? await uploadProductImage(form.id, file, "work")
+        : await fileToDataUrl(file);
+      set("workPhotos", [...(form.workPhotos || []), url]);
+    } catch (e) {
+      onError("Não consegui enviar a foto: " + e.message);
+    }
+  }
+
+  return (
+    <div className="modal-backdrop" onClick={onClose}>
+      <div className="modal" onClick={(e) => e.stopPropagation()}>
+        <div className="modal-body">
+          <h2>{form.name || "Nova joia"}</h2>
+          <div className="form-grid">
+            <div className="field">
+              <label>Nome da joia</label>
+              <input value={form.name} onChange={(e) => set("name", e.target.value)} />
+            </div>
+            <div className="field">
+              <label>Categoria</label>
+              <input value={form.category} onChange={(e) => set("category", e.target.value)} />
+            </div>
+            <div className="field">
+              <label>Preço da cliente (R$) — vazio = “Preço sob consulta”</label>
+              <input value={form.priceReais} onChange={(e) => set("priceReais", e.target.value)} placeholder="Ex.: 49,90" />
+            </div>
+            <div className="field">
+              <label>Taxa de colocação (R$) — opcional</label>
+              <input value={form.placementReais} onChange={(e) => set("placementReais", e.target.value)} placeholder="Ex.: 20,00" />
+            </div>
+            <div className="field full">
+              <label>Promoção — opcional</label>
+              <input value={form.promoText || ""} onChange={(e) => set("promoText", e.target.value)} placeholder="Ex.: 10% off nesta semana" />
+            </div>
+            <div className="field full">
+              <label>Observações — opcional</label>
+              <textarea rows={2} value={form.notes || ""} onChange={(e) => set("notes", e.target.value)} />
+            </div>
+            <div className="field full">
+              <label>Especificações — uma por linha</label>
+              <textarea rows={5} value={form.specsText} onChange={(e) => set("specsText", e.target.value)} />
+            </div>
+          </div>
+
+          <h3 className="section-title">Foto do produto (principal)</h3>
+          {form.image ? (
+            <img src={form.image} alt="Foto do produto" style={{ width: 160, height: 160, objectFit: "cover", borderRadius: 12, border: "1px solid var(--line)" }} />
+          ) : (
+            <p className="note">Sem foto do produto ainda.</p>
+          )}
+          <div style={{ marginTop: 10 }}>
+            <label className="btn btn-ghost btn-sm" style={{ display: "inline-block" }}>
+              Trocar foto do produto
+              <input type="file" accept="image/*" style={{ display: "none" }} onChange={(e) => pickMainPhoto(e.target.files[0])} />
+            </label>
+          </div>
+
+          <h3 className="section-title">
+            Fotos dos seus trabalhos com esta joia (até 4)
+          </h3>
+          <div className="work-grid">
+            {(form.workPhotos || []).map((url, i) => (
+              <div key={i} style={{ position: "relative" }}>
+                <img src={url} alt={`Trabalho ${i + 1}`} />
+                <button
+                  className="btn btn-ghost btn-sm"
+                  style={{ marginTop: 6 }}
+                  onClick={() =>
+                    set("workPhotos", form.workPhotos.filter((_, j) => j !== i))
+                  }
+                >
+                  Remover
+                </button>
+              </div>
+            ))}
+          </div>
+          {(form.workPhotos || []).length < 4 ? (
+            <div style={{ marginTop: 10 }}>
+              <label className="btn btn-ghost btn-sm" style={{ display: "inline-block" }}>
+                + Adicionar foto de trabalho
+                <input type="file" accept="image/*" style={{ display: "none" }} onChange={(e) => addWorkPhoto(e.target.files[0])} />
+              </label>
+            </div>
+          ) : null}
+
+          <div className="modal-actions">
+            <button className="btn btn-pink" onClick={save} disabled={busy}>
+              {busy ? "Salvando..." : "Salvar joia"}
+            </button>
+            <button className="btn btn-ghost" onClick={onClose}>
+              Cancelar
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  );
+}

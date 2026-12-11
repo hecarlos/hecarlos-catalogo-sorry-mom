@@ -1,1 +1,193 @@
-aW1wb3J0IHsgdXNlU3RhdGUgfSBmcm9tICJyZWFjdCI7CmltcG9ydCB7IElNQUdFUyB9IGZyb20gIi4uL2RhdGEvaW1hZ2VzIjsKaW1wb3J0IHsgV0hBVFNBUFBfVVJMLCBmb3JtYXRQcmljZSwgd2hhdHNhcHBMaW5rIH0gZnJvbSAiLi4vZGF0YS9zZWVkIjsKCi8vIFDDoWdpbmEgcMO6YmxpY2EgZG8gY2F0w6Fsb2dvOiBncmFkZSBkZSBqb2lhcyArIGRldGFsaGUgYW8gY2xpY2FyLgovLyBBIGZvdG8gZGUgY2FkYSBjYXJ0w6NvIMOpIGEgRk9UTyBETyBQUk9EVVRPLiBGb3RvcyBkZSB0cmFiYWxobyAoZW0KLy8gY2xpZW50ZXMpIGFwYXJlY2VtIHPDsyBkZW50cm8gZG8gZGV0YWxoZSwgbnVtYSBzZcOnw6NvIHNlcGFyYWRhLgpleHBvcnQgZGVmYXVsdCBmdW5jdGlvbiBDYXRhbG9nKHsgcHJvZHVjdHMsIG9uQWRtaW4gfSkgewogIGNvbnN0IFtzZWxlY3RlZCwgc2V0U2VsZWN0ZWRdID0gdXNlU3RhdGUobnVsbCk7CgogIHJldHVybiAoCiAgICA8ZGl2IGNsYXNzTmFtZT0icGFnZSI+CiAgICAgIDxoZWFkZXIgY2xhc3NOYW1lPSJoZWFkZXIiPgogICAgICAgIDxpbWcgY2xhc3NOYW1lPSJsb2dvIiBzcmM9e0lNQUdFUy5sb2dvfSBhbHQ9IlNvcnJ5IE1vbSDigJQgVGF0dG9vIOKAoiBQaWVyY2luZyIgLz4KICAgICAgICA8ZGl2IGNsYXNzTmFtZT0ibmVvbi1saW5lIiAvPgogICAgICAgIDxwIGNsYXNzTmFtZT0idGFnbGluZSI+VGF0dG9vIOKAoiBQaWVyY2luZyDigJQgU2luY2UgMjAxODwvcD4KICAgICAgPC9oZWFkZXI+CgogICAgICA8cCBjbGFzc05hbWU9Imhlcm8iPgogICAgICAgIENhdMOhbG9nbyBkZSBwaWVyY2luZ3MgZG8gZXN0w7pkaW8gU29ycnkgTW9tLiBUb3F1ZSBudW1hIGpvaWEgcGFyYSB2ZXIKICAgICAgICBhcyBlc3BlY2lmaWNhw6fDtWVzIGUgY2hhbWUgbm8gV2hhdHNBcHAgcGFyYSBwZWRpciBhIHN1YS4KICAgICAgPC9wPgogICAgICA8ZGl2IHN0eWxlPXt7IHRleHRBbGlnbjogImNlbnRlciIsIG1hcmdpbkJvdHRvbTogMjggfX0+CiAgICAgICAgPGEKICAgICAgICAgIGNsYXNzTmFtZT0iYnRuIGJ0bi13YSIKICAgICAgICAgIGhyZWY9e3doYXRzYXBwTGluaygiT2zDoSEgVmkgbyBjYXTDoWxvZ28gZGEgU29ycnkgTW9tIGUgcXVlcm8gdW1hIGpvaWEuIil9CiAgICAgICAgICB0YXJnZXQ9Il9ibGFuayIKICAgICAgICAgIHJlbD0ibm9yZWZlcnJlciIKICAgICAgICA+CiAgICAgICAgICBDaGFtYXIgbm8gV2hhdHNBcHAg4oCUICg1MSkgOTkzNjMtNzk5NQogICAgICAgIDwvYT4KICAgICAgPC9kaXY+CgogICAgICA8ZGl2IGNsYXNzTmFtZT0iZ3JpZCI+CiAgICAgICAge3Byb2R1Y3RzLm1hcCgocCkgPT4gKAogICAgICAgICAgPGFydGljbGUKICAgICAgICAgICAgY2xhc3NOYW1lPSJjYXJkIgogICAgICAgICAgICBrZXk9e3AuaWR9CiAgICAgICAgICAgIG9uQ2xpY2s9eygpID0+IHNldFNlbGVjdGVkKHApfQogICAgICAgICAgPgogICAgICAgICAgICB7cC5pbWFnZSA/ICgKICAgICAgICAgICAgICA8aW1nIHNyYz17cC5pbWFnZX0gYWx0PXtwLm5hbWV9IGxvYWRpbmc9ImxhenkiIC8+CiAgICAgICAgICAgICkgOiAoCiAgICAgICAgICAgICAgPGRpdgogICAgICAgICAgICAgICAgc3R5bGU9e3sKICAgICAgICAgICAgICAgICAgYXNwZWN0UmF0aW86ICIxIC8gMSIsCiAgICAgICAgICAgICAgICAgIGRpc3BsYXk6ICJmbGV4IiwKICAgICAgICAgICAgICAgICAgYWxpZ25JdGVtczogImNlbnRlciIsCiAgICAgICAgICAgICAgICAgIGp1c3RpZnlDb250ZW50OiAiY2VudGVyIiwKICAgICAgICAgICAgICAgICAgY29sb3I6ICIjNzc3IiwKICAgICAgICAgICAgICAgICAgYmFja2dyb3VuZDogIiMxMTEiLAogICAgICAgICAgICAgICAgfX0KICAgICAgICAgICAgICA+CiAgICAgICAgICAgICAgICBTZW0gZm90bwogICAgICAgICAgICAgIDwvZGl2PgogICAgICAgICAgICApfQogICAgICAgICAgICA8ZGl2IGNsYXNzTmFtZT0iY2FyZC1ib2R5Ij4KICAgICAgICAgICAgICA8ZGl2IGNsYXNzTmFtZT0iY2FyZC1jYXRlZ29yeSI+e3AuY2F0ZWdvcnkgfHwgIlBpZXJjaW5nIn08L2Rpdj4KICAgICAgICAgICAgICA8ZGl2IGNsYXNzTmFtZT0iY2FyZC1uYW1lIj57cC5uYW1lfTwvZGl2PgogICAgICAgICAgICAgIDxkaXYKICAgICAgICAgICAgICAgIGNsYXNzTmFtZT17CiAgICAgICAgICAgICAgICAgICJjYXJkLXByaWNlIiArCiAgICAgICAgICAgICAgICAgIChwLnByaWNlQ2VudHMgPT09IG51bGwgfHwgcC5wcmljZUNlbnRzID09PSB1bmRlZmluZWQKICAgICAgICAgICAgICAgICAgICA/ICIgY29uc3VsdGEiCiAgICAgICAgICAgICAgICAgICAgOiAiIikKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICA+CiAgICAgICAgICAgICAgICB7Zm9ybWF0UHJpY2UocC5wcmljZUNlbnRzKX0KICAgICAgICAgICAgICA8L2Rpdj4KICAgICAgICAgICAgICB7cC5wcm9tb1RleHQgPyAoCiAgICAgICAgICAgICAgICA8c3BhbiBjbGFzc05hbWU9ImNhcmQtcHJvbW8iPntwLnByb21vVGV4dH08L3NwYW4+CiAgICAgICAgICAgICAgKSA6IG51bGx9CiAgICAgICAgICAgIDwvZGl2PgogICAgICAgICAgPC9hcnRpY2xlPgogICAgICAgICkpfQogICAgICA8L2Rpdj4KCiAgICAgIHtzZWxlY3RlZCA/ICgKICAgICAgICA8UHJvZHVjdERldGFpbCBwcm9kdWN0PXtzZWxlY3RlZH0gb25DbG9zZT17KCkgPT4gc2V0U2VsZWN0ZWQobnVsbCl9IC8+CiAgICAgICkgOiBudWxsfQoKICAgICAgPGZvb3RlciBjbGFzc05hbWU9ImZvb3RlciI+CiAgICAgICAgPGRpdj4KICAgICAgICAgIFNvcnJ5IE1vbSDigJQgVGF0dG9vIOKAoiBQaWVyY2luZywgc2luY2UgMjAxOAogICAgICAgIDwvZGl2PgogICAgICAgIDxkaXY+CiAgICAgICAgICBXaGF0c0FwcDp7IiAifQogICAgICAgICAgPGEgaHJlZj17V0hBVFNBUFBfVVJMfSB0YXJnZXQ9Il9ibGFuayIgcmVsPSJub3JlZmVycmVyIj4KICAgICAgICAgICAgKDUxKSA5OTM2My03OTk1CiAgICAgICAgICA8L2E+CiAgICAgICAgPC9kaXY+CiAgICAgICAgPGRpdj4KICAgICAgICAgIDxidXR0b24KICAgICAgICAgICAgY2xhc3NOYW1lPSJidG4gYnRuLWdob3N0IGJ0bi1zbSIKICAgICAgICAgICAgc3R5bGU9e3sgbWFyZ2luVG9wOiAxMiB9fQogICAgICAgICAgICBvbkNsaWNrPXtvbkFkbWlufQogICAgICAgICAgPgogICAgICAgICAgICDDgXJlYSBkYSBHaXNlbGUgKGFkbWluKQogICAgICAgICAgPC9idXR0b24+CiAgICAgICAgPC9kaXY+CiAgICAgIDwvZm9vdGVyPgogICAgPC9kaXY+CiAgKTsKfQoKZnVuY3Rpb24gUHJvZHVjdERldGFpbCh7IHByb2R1Y3QsIG9uQ2xvc2UgfSkgewogIGNvbnN0IFtiaWcsIHNldEJpZ10gPSB1c2VTdGF0ZShwcm9kdWN0LmltYWdlIHx8ICIiKTsKICBjb25zdCB3b3JrUGhvdG9zID0gcHJvZHVjdC53b3JrUGhvdG9zIHx8IFtdOwogIGNvbnN0IHZhcmlhbnRzID0gcHJvZHVjdC52YXJpYW50cyB8fCBbXTsKCiAgcmV0dXJuICgKICAgIDxkaXYgY2xhc3NOYW1lPSJtb2RhbC1iYWNrZHJvcCIgb25DbGljaz17b25DbG9zZX0+CiAgICAgIDxkaXYgY2xhc3NOYW1lPSJtb2RhbCIgb25DbGljaz17KGUpID0+IGUuc3RvcFByb3BhZ2F0aW9uKCl9PgogICAgICAgIHtiaWcgPyA8aW1nIGNsYXNzTmFtZT0ibWFpbiIgc3JjPXtiaWd9IGFsdD17cHJvZHVjdC5uYW1lfSAvPiA6IG51bGx9CiAgICAgICAgPGRpdiBjbGFzc05hbWU9Im1vZGFsLWJvZHkiPgogICAgICAgICAgPGRpdiBjbGFzc05hbWU9ImNhcmQtY2F0ZWdvcnkiPntwcm9kdWN0LmNhdGVnb3J5IHx8ICJQaWVyY2luZyJ9PC9kaXY+CiAgICAgICAgICA8aDI+e3Byb2R1Y3QubmFtZX08L2gyPgogICAgICAgICAgPGRpdiBjbGFzc05hbWU9ImNhcmQtcHJpY2UiIHN0eWxlPXt7IGZvbnRTaXplOiAyMiB9fT4KICAgICAgICAgICAge2Zvcm1hdFByaWNlKHByb2R1Y3QucHJpY2VDZW50cyl9CiAgICAgICAgICA8L2Rpdj4KICAgICAgICAgIHtwcm9kdWN0LnBsYWNlbWVudEZlZUNlbnRzID8gKAogICAgICAgICAgICA8cCBjbGFzc05hbWU9Im5vdGUiPgogICAgICAgICAgICAgIENvbG9jYcOnw6NvOiB7Zm9ybWF0UHJpY2UocHJvZHVjdC5wbGFjZW1lbnRGZWVDZW50cyl9CiAgICAgICAgICAgIDwvcD4KICAgICAgICAgICkgOiBudWxsfQogICAgICAgICAge3Byb2R1Y3QucHJvbW9UZXh0ID8gKAogICAgICAgICAgICA8cD4KICAgICAgICAgICAgICA8c3BhbiBjbGFzc05hbWU9ImNhcmQtcHJvbW8iPntwcm9kdWN0LnByb21vVGV4dH08L3NwYW4+CiAgICAgICAgICAgIDwvcD4KICAgICAgICAgICkgOiBudWxsfQogICAgICAgICAge3Byb2R1Y3Qubm90ZXMgPyA8cCBjbGFzc05hbWU9Im5vdGUiPntwcm9kdWN0Lm5vdGVzfTwvcD4gOiBudWxsfQoKICAgICAgICAgIHt2YXJpYW50cy5sZW5ndGggPiAwID8gKAogICAgICAgICAgICA8PgogICAgICAgICAgICAgIDxoMyBjbGFzc05hbWU9InNlY3Rpb24tdGl0bGUiPlZhcmlhw6fDtWVzPC9oMz4KICAgICAgICAgICAgICA8dWwgY2xhc3NOYW1lPSJzcGVjcyI+CiAgICAgICAgICAgICAgICB7dmFyaWFudHMubWFwKCh2LCBpKSA9PiAoCiAgICAgICAgICAgICAgICAgIDxsaSBrZXk9e2l9PgogICAgICAgICAgICAgICAgICAgIHt2LmxhYmVsfQogICAgICAgICAgICAgICAgICAgIHt2LnNrdSA/IGAg4oCUIFNLVSAke3Yuc2t1fWAgOiAiIn0KICAgICAgICAgICAgICAgICAgICB7di5zdXBwbGllclByaWNlQ2VudHMKICAgICAgICAgICAgICAgICAgICAgID8gYCDigJQgcmVmLiBmb3JuZWNlZG9yICR7Zm9ybWF0UHJpY2Uodi5zdXBwbGllclByaWNlQ2VudHMpfWAKICAgICAgICAgICAgICAgICAgICAgIDogIiJ9CiAgICAgICAgICAgICAgICAgIDwvbGk+CiAgICAgICAgICAgICAgICApKX0KICAgICAgICAgICAgICA8L3VsPgogICAgICAgICAgICA8Lz4KICAgICAgICAgICkgOiBudWxsfQoKICAgICAgICAgIDxoMyBjbGFzc05hbWU9InNlY3Rpb24tdGl0bGUiPkVzcGVjaWZpY2HDp8O1ZXM8L2gzPgogICAgICAgICAgPHVsIGNsYXNzTmFtZT0ic3BlY3MiPgogICAgICAgICAgICB7KHByb2R1Y3Quc3BlY3MgfHwgW10pLm1hcCgocywgaSkgPT4gKAogICAgICAgICAgICAgIDxsaSBrZXk9e2l9PntzfTwvbGk+CiAgICAgICAgICAgICkpfQogICAgICAgICAgPC91bD4KCiAgICAgICAgICB7d29ya1Bob3Rvcy5sZW5ndGggPiAwID8gKAogICAgICAgICAgICA8PgogICAgICAgICAgICAgIDxoMyBjbGFzc05hbWU9InNlY3Rpb24tdGl0bGUiPgogICAgICAgICAgICAgICAgVHJhYmFsaG9zIGRhIEdpc2VsZSBjb20gZXN0YSBqb2lhCiAgICAgICAgICAgICAgPC9oMz4KICAgICAgICAgICAgICA8ZGl2IGNsYXNzTmFtZT0id29yay1ncmlkIj4KICAgICAgICAgICAgICAgIHt3b3JrUGhvdG9zLm1hcCgodXJsLCBpKSA9PiAoCiAgICAgICAgICAgICAgICAgIDxpbWcKICAgICAgICAgICAgICAgICAgICBrZXk9e2l9CiAgICAgICAgICAgICAgICAgICAgc3JjPXt1cmx9CiAgICAgICAgICAgICAgICAgICAgYWx0PXtgVHJhYmFsaG8gZGEgR2lzZWxlIGNvbSAke3Byb2R1Y3QubmFtZX1gfQogICAgICAgICAgICAgICAgICAgIG9uQ2xpY2s9eygpID0+IHNldEJpZyh1cmwpfQogICAgICAgICAgICAgICAgICAgIHN0eWxlPXt7IGN1cnNvcjogInBvaW50ZXIiIH19CiAgICAgICAgICAgICAgICAgIC8+CiAgICAgICAgICAgICAgICApKX0KICAgICAgICAgICAgICA8L2Rpdj4KICAgICAgICAgICAgPC8+CiAgICAgICAgICApIDogbnVsbH0KCiAgICAgICAgICA8ZGl2IGNsYXNzTmFtZT0ibW9kYWwtYWN0aW9ucyI+CiAgICAgICAgICAgIDxhCiAgICAgICAgICAgICAgY2xhc3NOYW1lPSJidG4gYnRuLXdhIgogICAgICAgICAgICAgIGhyZWY9e3doYXRzYXBwTGluayhgT2zDoSEgUXVlcm8gYSBqb2lhICR7cHJvZHVjdC5uYW1lfS5gKX0KICAgICAgICAgICAgICB0YXJnZXQ9Il9ibGFuayIKICAgICAgICAgICAgICByZWw9Im5vcmVmZXJyZXIiCiAgICAgICAgICAgID4KICAgICAgICAgICAgICBQZWRpciBlc3RhIGpvaWEgbm8gV2hhdHNBcHAKICAgICAgICAgICAgPC9hPgogICAgICAgICAgICA8YnV0dG9uIGNsYXNzTmFtZT0iYnRuIGJ0bi1naG9zdCIgb25DbGljaz17b25DbG9zZX0+CiAgICAgICAgICAgICAgRmVjaGFyCiAgICAgICAgICAgIDwvYnV0dG9uPgogICAgICAgICAgPC9kaXY+CiAgICAgICAgPC9kaXY+CiAgICAgIDwvZGl2PgogICAgPC9kaXY+CiAgKTsKfQo=
+import { useState } from "react";
+import { IMAGES } from "../data/images";
+import { WHATSAPP_URL, formatPrice, whatsappLink } from "../data/seed";
+
+// Página pública do catálogo: grade de joias + detalhe ao clicar.
+// A foto de cada cartão é a FOTO DO PRODUTO. Fotos de trabalho (em
+// clientes) aparecem só dentro do detalhe, numa seção separada.
+export default function Catalog({ products, onAdmin }) {
+  const [selected, setSelected] = useState(null);
+
+  return (
+    <div className="page">
+      <header className="header">
+        <img className="logo" src={IMAGES.logo} alt="Sorry Mom — Tattoo • Piercing" />
+        <div className="neon-line" />
+        <p className="tagline">Tattoo • Piercing — Since 2018</p>
+      </header>
+
+      <p className="hero">
+        Catálogo de piercings do estúdio Sorry Mom. Toque numa joia para ver
+        as especificações e chame no WhatsApp para pedir a sua.
+      </p>
+      <div style={{ textAlign: "center", marginBottom: 28 }}>
+        <a
+          className="btn btn-wa"
+          href={whatsappLink("Olá! Vi o catálogo da Sorry Mom e quero uma joia.")}
+          target="_blank"
+          rel="noreferrer"
+        >
+          Chamar no WhatsApp — (51) 99363-7995
+        </a>
+      </div>
+
+      <div className="grid">
+        {products.map((p) => (
+          <article
+            className="card"
+            key={p.id}
+            onClick={() => setSelected(p)}
+          >
+            {p.image ? (
+              <img src={p.image} alt={p.name} loading="lazy" />
+            ) : (
+              <div
+                style={{
+                  aspectRatio: "1 / 1",
+                  display: "flex",
+                  alignItems: "center",
+                  justifyContent: "center",
+                  color: "#777",
+                  background: "#111",
+                }}
+              >
+                Sem foto
+              </div>
+            )}
+            <div className="card-body">
+              <div className="card-category">{p.category || "Piercing"}</div>
+              <div className="card-name">{p.name}</div>
+              <div
+                className={
+                  "card-price" +
+                  (p.priceCents === null || p.priceCents === undefined
+                    ? " consulta"
+                    : "")
+                }
+              >
+                {formatPrice(p.priceCents)}
+              </div>
+              {p.promoText ? (
+                <span className="card-promo">{p.promoText}</span>
+              ) : null}
+            </div>
+          </article>
+        ))}
+      </div>
+
+      {selected ? (
+        <ProductDetail product={selected} onClose={() => setSelected(null)} />
+      ) : null}
+
+      <footer className="footer">
+        <div>
+          Sorry Mom — Tattoo • Piercing, since 2018
+        </div>
+        <div>
+          WhatsApp:{" "}
+          <a href={WHATSAPP_URL} target="_blank" rel="noreferrer">
+            (51) 99363-7995
+          </a>
+        </div>
+        <div>
+          <button
+            className="btn btn-ghost btn-sm"
+            style={{ marginTop: 12 }}
+            onClick={onAdmin}
+          >
+            Área da Gisele (admin)
+          </button>
+        </div>
+      </footer>
+    </div>
+  );
+}
+
+function ProductDetail({ product, onClose }) {
+  const [big, setBig] = useState(product.image || "");
+  const workPhotos = product.workPhotos || [];
+  const variants = product.variants || [];
+
+  return (
+    <div className="modal-backdrop" onClick={onClose}>
+      <div className="modal" onClick={(e) => e.stopPropagation()}>
+        {big ? <img className="main" src={big} alt={product.name} /> : null}
+        <div className="modal-body">
+          <div className="card-category">{product.category || "Piercing"}</div>
+          <h2>{product.name}</h2>
+          <div className="card-price" style={{ fontSize: 22 }}>
+            {formatPrice(product.priceCents)}
+          </div>
+          {product.placementFeeCents ? (
+            <p className="note">
+              Colocação: {formatPrice(product.placementFeeCents)}
+            </p>
+          ) : null}
+          {product.promoText ? (
+            <p>
+              <span className="card-promo">{product.promoText}</span>
+            </p>
+          ) : null}
+          {product.notes ? <p className="note">{product.notes}</p> : null}
+
+          {variants.length > 0 ? (
+            <>
+              <h3 className="section-title">Variações</h3>
+              <ul className="specs">
+                {variants.map((v, i) => (
+                  <li key={i}>
+                    {v.label}
+                    {v.sku ? ` — SKU ${v.sku}` : ""}
+                    {v.supplierPriceCents
+                      ? ` — ref. fornecedor ${formatPrice(v.supplierPriceCents)}`
+                      : ""}
+                  </li>
+                ))}
+              </ul>
+            </>
+          ) : null}
+
+          <h3 className="section-title">Especificações</h3>
+          <ul className="specs">
+            {(product.specs || []).map((s, i) => (
+              <li key={i}>{s}</li>
+            ))}
+          </ul>
+
+          {workPhotos.length > 0 ? (
+            <>
+              <h3 className="section-title">
+                Trabalhos da Gisele com esta joia
+              </h3>
+              <div className="work-grid">
+                {workPhotos.map((url, i) => (
+                  <img
+                    key={i}
+                    src={url}
+                    alt={`Trabalho da Gisele com ${product.name}`}
+                    onClick={() => setBig(url)}
+                    style={{ cursor: "pointer" }}
+                  />
+                ))}
+              </div>
+            </>
+          ) : null}
+
+          <div className="modal-actions">
+            <a
+              className="btn btn-wa"
+              href={whatsappLink(`Olá! Quero a joia ${product.name}.`)}
+              target="_blank"
+              rel="noreferrer"
+            >
+              Pedir esta joia no WhatsApp
+            </a>
+            <button className="btn btn-ghost" onClick={onClose}>
+              Fechar
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  );
+}

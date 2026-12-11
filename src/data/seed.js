@@ -1,1 +1,225 @@
-aW1wb3J0IHsgSU1BR0VTIH0gZnJvbSAiLi9pbWFnZXMiOwoKLy8gSm9pYXMgaW5pY2lhaXMgZG8gY2F0w6Fsb2dvIGRhIFNvcnJ5IE1vbSwgY29tIGEgZm90byBkbyBQUk9EVVRPIGVtIGNhZGEKLy8gdW1hIChuw6NvIGZvdG8gZGUgdHJhYmFsaG8pLiBQcmXDp29zIGNvbWXDp2FtIHZhemlvczogbm8gc2l0ZSBhcGFyZWNlCi8vICJQcmXDp28gc29iIGNvbnN1bHRhIiBhdMOpIGEgR2lzZWxlIGRlZmluaXIgbyB2YWxvciBkZWxhIG5hIMOhcmVhIGRhIGFkbWluLgpleHBvcnQgY29uc3QgQURNSU5fRU1BSUwgPSAicGVyZWlyYWdpc2VsZTk4OEBnbWFpbC5jb20iOwpleHBvcnQgY29uc3QgV0hBVFNBUFBfTlVNQkVSID0gIjU1NTE5OTM2Mzc5OTUiOyAvLyA1MSA5OTM2My03OTk1CmV4cG9ydCBjb25zdCBXSEFUU0FQUF9VUkwgPSBgaHR0cHM6Ly93YS5tZS8ke1dIQVRTQVBQX05VTUJFUn1gOwoKZXhwb3J0IGZ1bmN0aW9uIHdoYXRzYXBwTGluayhtZXNzYWdlKSB7CiAgcmV0dXJuIGAke1dIQVRTQVBQX1VSTH0/dGV4dD0ke2VuY29kZVVSSUNvbXBvbmVudChtZXNzYWdlKX1gOwp9CgpleHBvcnQgZnVuY3Rpb24gZm9ybWF0UHJpY2UocHJpY2VDZW50cykgewogIGlmIChwcmljZUNlbnRzID09PSBudWxsIHx8IHByaWNlQ2VudHMgPT09IHVuZGVmaW5lZCB8fCBwcmljZUNlbnRzID09PSAiIikgewogICAgcmV0dXJuICJQcmXDp28gc29iIGNvbnN1bHRhIjsKICB9CiAgcmV0dXJuIChOdW1iZXIocHJpY2VDZW50cykgLyAxMDApLnRvTG9jYWxlU3RyaW5nKCJwdC1CUiIsIHsKICAgIHN0eWxlOiAiY3VycmVuY3kiLAogICAgY3VycmVuY3k6ICJCUkwiLAogIH0pOwp9CgpleHBvcnQgY29uc3QgU0VFRF9QUk9EVUNUUyA9IFsKICB7CiAgICBpZDogImpvaWEtdW1iaWdvLWNvcmFjYW8iLAogICAgbmFtZTogIkpvaWEgVW1iaWdvIENvcmHDp8OjbyIsCiAgICBjYXRlZ29yeTogIlVtYmlnbyIsCiAgICBpbWFnZTogSU1BR0VTLnAwMSwKICAgIHByaWNlQ2VudHM6IG51bGwsCiAgICBwbGFjZW1lbnRGZWVDZW50czogbnVsbCwKICAgIHByb21vVGV4dDogIiIsCiAgICBub3RlczogIiIsCiAgICBzcGVjczogWwogICAgICAiRXNwZXNzdXJhIGRhIGhhc3RlOiAxLjYgbW0iLAogICAgICAiQ29tcHJpbWVudG8gZGEgaGFzdGU6IDEwIG1tIiwKICAgICAgIkZlY2hvOiBSb3NjYSBpbnRlcm5hIiwKICAgICAgIlBlZHJhOiBaaXJjw7RuaWEiLAogICAgXSwKICAgIHZhcmlhbnRzOiBbXSwKICAgIHdvcmtQaG90b3M6IFtdLAogICAgc291cmNlVXJsOiAiIiwKICAgIG9yZGVyOiAxLAogIH0sCiAgewogICAgaWQ6ICJtaW5pLWJhcmJlbGwtZmxvciIsCiAgICBuYW1lOiAiTWluaSBCYXJiZWxsIEZsb3IiLAogICAgY2F0ZWdvcnk6ICJNaW5pIEJhcmJlbGwiLAogICAgaW1hZ2U6IElNQUdFUy5wMDIsCiAgICBwcmljZUNlbnRzOiBudWxsLAogICAgcGxhY2VtZW50RmVlQ2VudHM6IG51bGwsCiAgICBwcm9tb1RleHQ6ICIiLAogICAgbm90ZXM6ICIiLAogICAgc3BlY3M6IFsKICAgICAgIkVzcGVzc3VyYSBkYSBoYXN0ZTogMS4yIG1tIiwKICAgICAgIkNvbXByaW1lbnRvIGRhIGhhc3RlOiA4IG1tIiwKICAgICAgIlBlZHJhOiA1IHppcmPDtG5pYXMiLAogICAgXSwKICAgIHZhcmlhbnRzOiBbXSwKICAgIHdvcmtQaG90b3M6IFtdLAogICAgc291cmNlVXJsOiAiIiwKICAgIG9yZGVyOiAyLAogIH0sCiAgewogICAgaWQ6ICJqb2lhLXVtYmlnby1mdXJ0YS1jb3IiLAogICAgbmFtZTogIkpvaWEgVW1iaWdvIEZ1cnRhLUNvciIsCiAgICBjYXRlZ29yeTogIlVtYmlnbyIsCiAgICBpbWFnZTogSU1BR0VTLnAwMywKICAgIHByaWNlQ2VudHM6IG51bGwsCiAgICBwbGFjZW1lbnRGZWVDZW50czogbnVsbCwKICAgIHByb21vVGV4dDogIiIsCiAgICBub3RlczogIiIsCiAgICBzcGVjczogWwogICAgICAiTWF0ZXJpYWw6IEHDp28gY2lyw7pyZ2ljbyIsCiAgICAgICJFc3Blc3N1cmEgZGEgaGFzdGU6IDEuNiBtbSIsCiAgICAgICJDb21wcmltZW50byBkYSBoYXN0ZTogMTAgbW0iLAogICAgICAiRmVjaG86IFJvc2NhIGV4dGVybmEiLAogICAgICAiUGVkcmE6IFppcmPDtG5pYSIsCiAgICBdLAogICAgdmFyaWFudHM6IFtdLAogICAgd29ya1Bob3RvczogW10sCiAgICBzb3VyY2VVcmw6ICIiLAogICAgb3JkZXI6IDMsCiAgfSwKICB7CiAgICBpZDogImpvaWEtdW1iaWdvLWF6dWwiLAogICAgbmFtZTogIkpvaWEgVW1iaWdvIEF6dWwiLAogICAgY2F0ZWdvcnk6ICJVbWJpZ28iLAogICAgaW1hZ2U6IElNQUdFUy5wMDQsCiAgICBwcmljZUNlbnRzOiBudWxsLAogICAgcGxhY2VtZW50RmVlQ2VudHM6IG51bGwsCiAgICBwcm9tb1RleHQ6ICIiLAogICAgbm90ZXM6ICIiLAogICAgc3BlY3M6IFsKICAgICAgIk1hdGVyaWFsOiBBw6dvIGNpcsO6cmdpY28iLAogICAgICAiRXNwZXNzdXJhIGRhIGhhc3RlOiAxLjYgbW0iLAogICAgICAiQ29tcHJpbWVudG8gZGEgaGFzdGU6IDEwIG1tIiwKICAgICAgIkZlY2hvOiBSb3NjYSBleHRlcm5hIiwKICAgICAgIlBlZHJhOiBaaXJjw7RuaWEiLAogICAgXSwKICAgIHZhcmlhbnRzOiBbXSwKICAgIHdvcmtQaG90b3M6IFtdLAogICAgc291cmNlVXJsOiAiIiwKICAgIG9yZGVyOiA0LAogIH0sCiAgewogICAgaWQ6ICJqb2lhLXVtYmlnby1yb3NhIiwKICAgIG5hbWU6ICJKb2lhIFVtYmlnbyBSb3NhIiwKICAgIGNhdGVnb3J5OiAiVW1iaWdvIiwKICAgIGltYWdlOiBJTUFHRVMucDA1LAogICAgcHJpY2VDZW50czogbnVsbCwKICAgIHBsYWNlbWVudEZlZUNlbnRzOiBudWxsLAogICAgcHJvbW9UZXh0OiAiIiwKICAgIG5vdGVzOiAiIiwKICAgIHNwZWNzOiBbCiAgICAgICJNYXRlcmlhbDogQcOnbyBjaXLDunJnaWNvIiwKICAgICAgIkVzcGVzc3VyYSBkYSBoYXN0ZTogMS42IG1tIiwKICAgICAgIkNvbXByaW1lbnRvIGRhIGhhc3RlOiAxMCBtbSIsCiAgICAgICJGZWNobzogUm9zY2EgaW50ZXJuYSIsCiAgICAgICJQZWRyYTogWmlyY8O0bmlhIiwKICAgIF0sCiAgICB2YXJpYW50czogW10sCiAgICB3b3JrUGhvdG9zOiBbXSwKICAgIHNvdXJjZVVybDogIiIsCiAgICBvcmRlcjogNSwKICB9LAogIHsKICAgIGlkOiAiam9pYS1sYWJyZXQtZmxvci1saXNhIiwKICAgIG5hbWU6ICJKb2lhIExhYnJldCBGbG9yIExpc2EiLAogICAgY2F0ZWdvcnk6ICJMYWJyZXQiLAogICAgaW1hZ2U6IElNQUdFUy5wMDYsCiAgICBwcmljZUNlbnRzOiBudWxsLAogICAgcGxhY2VtZW50RmVlQ2VudHM6IG51bGwsCiAgICBwcm9tb1RleHQ6ICIiLAogICAgbm90ZXM6ICIiLAogICAgc3BlY3M6IFsKICAgICAgIk1hdGVyaWFsOiBBw6dvIGNpcsO6cmdpY28gUFZEIGdvbGQiLAogICAgICAiRXNwZXNzdXJhIGRhIGhhc3RlOiAxLjIgbW0iLAogICAgICAiQ29tcHJpbWVudG8gZGEgaGFzdGU6IDggbW0iLAogICAgICAiRmVjaG86IFJvc2NhIGludGVybmEiLAogICAgXSwKICAgIHZhcmlhbnRzOiBbXSwKICAgIHdvcmtQaG90b3M6IFtdLAogICAgc291cmNlVXJsOiAiIiwKICAgIG9yZGVyOiA2LAogIH0sCiAgewogICAgaWQ6ICJqb2lhLWxhYnJldC1yYWlvIiwKICAgIG5hbWU6ICJKb2lhIExhYnJldCBSYWlvIiwKICAgIGNhdGVnb3J5OiAiTGFicmV0IiwKICAgIGltYWdlOiBJTUFHRVMucDA3LAogICAgcHJpY2VDZW50czogbnVsbCwKICAgIHBsYWNlbWVudEZlZUNlbnRzOiBudWxsLAogICAgcHJvbW9UZXh0OiAiIiwKICAgIG5vdGVzOiAiIiwKICAgIHNwZWNzOiBbCiAgICAgICJNYXRlcmlhbDogQcOnbyBjaXLDunJnaWNvIiwKICAgICAgIkVzcGVzc3VyYSBkYSBoYXN0ZTogMS4yIG1tIiwKICAgICAgIkNvbXByaW1lbnRvIGRhIGhhc3RlOiA4IG1tIiwKICAgICAgIkZlY2hvOiBSb3NjYSBpbnRlcm5hIiwKICAgIF0sCiAgICB2YXJpYW50czogW10sCiAgICB3b3JrUGhvdG9zOiBbXSwKICAgIHNvdXJjZVVybDogIiIsCiAgICBvcmRlcjogNywKICB9LAogIHsKICAgIGlkOiAiam9pYS1taW5pLWJhcmJlbGwtYm9yYm9sZXRhIiwKICAgIG5hbWU6ICJKb2lhIE1pbmkgQmFyYmVsbCBCb3Jib2xldGEiLAogICAgY2F0ZWdvcnk6ICJNaW5pIEJhcmJlbGwiLAogICAgaW1hZ2U6IElNQUdFUy5wMDgsCiAgICBwcmljZUNlbnRzOiBudWxsLAogICAgcGxhY2VtZW50RmVlQ2VudHM6IG51bGwsCiAgICBwcm9tb1RleHQ6ICIiLAogICAgbm90ZXM6ICIiLAogICAgc3BlY3M6IFsKICAgICAgIk1hdGVyaWFsOiBBw6dvIGNpcsO6cmdpY28iLAogICAgICAiRXNwZXNzdXJhIGRhIGhhc3RlOiAxLjIgbW0iLAogICAgICAiQ29tcHJpbWVudG8gZGEgaGFzdGU6IDggbW0iLAogICAgICAiRmVjaG86IFJvc2NhIGludGVybmEiLAogICAgXSwKICAgIHZhcmlhbnRzOiBbXSwKICAgIHdvcmtQaG90b3M6IFtdLAogICAgc291cmNlVXJsOiAiIiwKICAgIG9yZGVyOiA4LAogIH0sCiAgewogICAgaWQ6ICJqb2lhLWNsaWNrZXIiLAogICAgbmFtZTogIkpvaWEgQ2xpY2tlciIsCiAgICBjYXRlZ29yeTogIkNsaWNrZXIiLAogICAgaW1hZ2U6IElNQUdFUy5wMDksCiAgICBwcmljZUNlbnRzOiBudWxsLAogICAgcGxhY2VtZW50RmVlQ2VudHM6IG51bGwsCiAgICBwcm9tb1RleHQ6ICIiLAogICAgbm90ZXM6ICIiLAogICAgc3BlY3M6IFsKICAgICAgIk1hdGVyaWFsOiBBw6dvIGNpcsO6cmdpY28gUFZEIGdvbGQiLAogICAgICAiRXNwZXNzdXJhOiAxLjIgbW0iLAogICAgICAiRGnDom1ldHJvOiAxMCBtbSIsCiAgICBdLAogICAgdmFyaWFudHM6IFtdLAogICAgd29ya1Bob3RvczogW10sCiAgICBzb3VyY2VVcmw6ICIiLAogICAgb3JkZXI6IDksCiAgfSwKICB7CiAgICBpZDogImpvaWEtY2xpY2tlci0xLTIiLAogICAgbmFtZTogIkpvaWEgQ2xpY2tlciAxLjIiLAogICAgY2F0ZWdvcnk6ICJDbGlja2VyIiwKICAgIGltYWdlOiBJTUFHRVMucDEwLAogICAgcHJpY2VDZW50czogbnVsbCwKICAgIHBsYWNlbWVudEZlZUNlbnRzOiBudWxsLAogICAgcHJvbW9UZXh0OiAiIiwKICAgIG5vdGVzOiAiIiwKICAgIHNwZWNzOiBbCiAgICAgICJNYXRlcmlhbDogQcOnbyBjaXLDunJnaWNvIFBWRCBnb2xkIiwKICAgICAgIkVzcGVzc3VyYTogMS4yIG1tIiwKICAgICAgIkRpw6JtZXRybzogOCBtbSIsCiAgICBdLAogICAgdmFyaWFudHM6IFtdLAogICAgd29ya1Bob3RvczogW10sCiAgICBzb3VyY2VVcmw6ICIiLAogICAgb3JkZXI6IDEwLAogIH0sCl07Cg==
+import { IMAGES } from "./images";
+
+// Joias iniciais do catálogo da Sorry Mom, com a foto do PRODUTO em cada
+// uma (não foto de trabalho). Preços começam vazios: no site aparece
+// "Preço sob consulta" até a Gisele definir o valor dela na área da admin.
+export const ADMIN_EMAIL = "pereiragisele988@gmail.com";
+export const WHATSAPP_NUMBER = "5551993637995"; // 51 99363-7995
+export const WHATSAPP_URL = `https://wa.me/${WHATSAPP_NUMBER}`;
+
+export function whatsappLink(message) {
+  return `${WHATSAPP_URL}?text=${encodeURIComponent(message)}`;
+}
+
+export function formatPrice(priceCents) {
+  if (priceCents === null || priceCents === undefined || priceCents === "") {
+    return "Preço sob consulta";
+  }
+  return (Number(priceCents) / 100).toLocaleString("pt-BR", {
+    style: "currency",
+    currency: "BRL",
+  });
+}
+
+export const SEED_PRODUCTS = [
+  {
+    id: "joia-umbigo-coracao",
+    name: "Joia Umbigo Coração",
+    category: "Umbigo",
+    image: IMAGES.p01,
+    priceCents: null,
+    placementFeeCents: null,
+    promoText: "",
+    notes: "",
+    specs: [
+      "Espessura da haste: 1.6 mm",
+      "Comprimento da haste: 10 mm",
+      "Fecho: Rosca interna",
+      "Pedra: Zircônia",
+    ],
+    variants: [],
+    workPhotos: [],
+    sourceUrl: "",
+    order: 1,
+  },
+  {
+    id: "mini-barbell-flor",
+    name: "Mini Barbell Flor",
+    category: "Mini Barbell",
+    image: IMAGES.p02,
+    priceCents: null,
+    placementFeeCents: null,
+    promoText: "",
+    notes: "",
+    specs: [
+      "Espessura da haste: 1.2 mm",
+      "Comprimento da haste: 8 mm",
+      "Pedra: 5 zircônias",
+    ],
+    variants: [],
+    workPhotos: [],
+    sourceUrl: "",
+    order: 2,
+  },
+  {
+    id: "joia-umbigo-furta-cor",
+    name: "Joia Umbigo Furta-Cor",
+    category: "Umbigo",
+    image: IMAGES.p03,
+    priceCents: null,
+    placementFeeCents: null,
+    promoText: "",
+    notes: "",
+    specs: [
+      "Material: Aço cirúrgico",
+      "Espessura da haste: 1.6 mm",
+      "Comprimento da haste: 10 mm",
+      "Fecho: Rosca externa",
+      "Pedra: Zircônia",
+    ],
+    variants: [],
+    workPhotos: [],
+    sourceUrl: "",
+    order: 3,
+  },
+  {
+    id: "joia-umbigo-azul",
+    name: "Joia Umbigo Azul",
+    category: "Umbigo",
+    image: IMAGES.p04,
+    priceCents: null,
+    placementFeeCents: null,
+    promoText: "",
+    notes: "",
+    specs: [
+      "Material: Aço cirúrgico",
+      "Espessura da haste: 1.6 mm",
+      "Comprimento da haste: 10 mm",
+      "Fecho: Rosca externa",
+      "Pedra: Zircônia",
+    ],
+    variants: [],
+    workPhotos: [],
+    sourceUrl: "",
+    order: 4,
+  },
+  {
+    id: "joia-umbigo-rosa",
+    name: "Joia Umbigo Rosa",
+    category: "Umbigo",
+    image: IMAGES.p05,
+    priceCents: null,
+    placementFeeCents: null,
+    promoText: "",
+    notes: "",
+    specs: [
+      "Material: Aço cirúrgico",
+      "Espessura da haste: 1.6 mm",
+      "Comprimento da haste: 10 mm",
+      "Fecho: Rosca interna",
+      "Pedra: Zircônia",
+    ],
+    variants: [],
+    workPhotos: [],
+    sourceUrl: "",
+    order: 5,
+  },
+  {
+    id: "joia-labret-flor-lisa",
+    name: "Joia Labret Flor Lisa",
+    category: "Labret",
+    image: IMAGES.p06,
+    priceCents: null,
+    placementFeeCents: null,
+    promoText: "",
+    notes: "",
+    specs: [
+      "Material: Aço cirúrgico PVD gold",
+      "Espessura da haste: 1.2 mm",
+      "Comprimento da haste: 8 mm",
+      "Fecho: Rosca interna",
+    ],
+    variants: [],
+    workPhotos: [],
+    sourceUrl: "",
+    order: 6,
+  },
+  {
+    id: "joia-labret-raio",
+    name: "Joia Labret Raio",
+    category: "Labret",
+    image: IMAGES.p07,
+    priceCents: null,
+    placementFeeCents: null,
+    promoText: "",
+    notes: "",
+    specs: [
+      "Material: Aço cirúrgico",
+      "Espessura da haste: 1.2 mm",
+      "Comprimento da haste: 8 mm",
+      "Fecho: Rosca interna",
+    ],
+    variants: [],
+    workPhotos: [],
+    sourceUrl: "",
+    order: 7,
+  },
+  {
+    id: "joia-mini-barbell-borboleta",
+    name: "Joia Mini Barbell Borboleta",
+    category: "Mini Barbell",
+    image: IMAGES.p08,
+    priceCents: null,
+    placementFeeCents: null,
+    promoText: "",
+    notes: "",
+    specs: [
+      "Material: Aço cirúrgico",
+      "Espessura da haste: 1.2 mm",
+      "Comprimento da haste: 8 mm",
+      "Fecho: Rosca interna",
+    ],
+    variants: [],
+    workPhotos: [],
+    sourceUrl: "",
+    order: 8,
+  },
+  {
+    id: "joia-clicker",
+    name: "Joia Clicker",
+    category: "Clicker",
+    image: IMAGES.p09,
+    priceCents: null,
+    placementFeeCents: null,
+    promoText: "",
+    notes: "",
+    specs: [
+      "Material: Aço cirúrgico PVD gold",
+      "Espessura: 1.2 mm",
+      "Diâmetro: 10 mm",
+    ],
+    variants: [],
+    workPhotos: [],
+    sourceUrl: "",
+    order: 9,
+  },
+  {
+    id: "joia-clicker-1-2",
+    name: "Joia Clicker 1.2",
+    category: "Clicker",
+    image: IMAGES.p10,
+    priceCents: null,
+    placementFeeCents: null,
+    promoText: "",
+    notes: "",
+    specs: [
+      "Material: Aço cirúrgico PVD gold",
+      "Espessura: 1.2 mm",
+      "Diâmetro: 8 mm",
+    ],
+    variants: [],
+    workPhotos: [],
+    sourceUrl: "",
+    order: 10,
+  },
+];

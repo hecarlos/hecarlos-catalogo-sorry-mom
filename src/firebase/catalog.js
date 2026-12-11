@@ -1,1 +1,157 @@
-Ly8gQWNlc3NvIGFvIEZpcmVzdG9yZSAvIFN0b3JhZ2UgZSBpbXBvcnRhw6fDo28gZG8gZm9ybmVjZWRvci4KLy8gU2VtIEZpcmViYXNlIGNvbmZpZ3VyYWRvLCBlc3RhcyBmdW7Dp8O1ZXMgbsOjbyBzw6NvIGNoYW1hZGFzOiBvIHNpdGUgdXNhIGFzCi8vIGpvaWFzIGluaWNpYWlzIGVtYnV0aWRhcyBlIGEgYWRtaW4gZmljYSBlbSBtb2RvIGRlIGF0aXZhw6fDo28uCmltcG9ydCB7CiAgY29sbGVjdGlvbiwKICBkb2MsCiAgc2V0RG9jLAogIHVwZGF0ZURvYywKICBkZWxldGVEb2MsCiAgb25TbmFwc2hvdCwKICBxdWVyeSwKICBvcmRlckJ5LAogIHNlcnZlclRpbWVzdGFtcCwKfSBmcm9tICJmaXJlYmFzZS9maXJlc3RvcmUiOwppbXBvcnQgewogIHJlZiwKICB1cGxvYWRCeXRlcywKICBnZXREb3dubG9hZFVSTCwKICBkZWxldGVPYmplY3QsCn0gZnJvbSAiZmlyZWJhc2Uvc3RvcmFnZSI7CmltcG9ydCB7IGRiLCBzdG9yYWdlIH0gZnJvbSAiLi9jb25maWciOwppbXBvcnQgeyBTRUVEX1BST0RVQ1RTIH0gZnJvbSAiLi4vZGF0YS9zZWVkIjsKCmV4cG9ydCBmdW5jdGlvbiBzdWJzY3JpYmVQcm9kdWN0cyhjYWxsYmFjaykgewogIGNvbnN0IHEgPSBxdWVyeShjb2xsZWN0aW9uKGRiLCAicHJvZHVjdHMiKSwgb3JkZXJCeSgib3JkZXIiLCAiYXNjIikpOwogIHJldHVybiBvblNuYXBzaG90KAogICAgcSwKICAgIChzbmFwKSA9PiB7CiAgICAgIGNvbnN0IGl0ZW1zID0gc25hcC5kb2NzLm1hcCgoZCkgPT4gKHsgaWQ6IGQuaWQsIC4uLmQuZGF0YSgpIH0pKTsKICAgICAgY2FsbGJhY2soaXRlbXMpOwogICAgfSwKICAgICgpID0+IGNhbGxiYWNrKFNFRURfUFJPRFVDVFMpCiAgKTsKfQoKZXhwb3J0IGFzeW5jIGZ1bmN0aW9uIHNhdmVQcm9kdWN0KHByb2R1Y3QpIHsKICBjb25zdCB7IGlkLCAuLi5kYXRhIH0gPSBwcm9kdWN0OwogIGF3YWl0IHNldERvYygKICAgIGRvYyhkYiwgInByb2R1Y3RzIiwgaWQpLAogICAgeyAuLi5kYXRhLCB1cGRhdGVkQXQ6IHNlcnZlclRpbWVzdGFtcCgpIH0sCiAgICB7IG1lcmdlOiB0cnVlIH0KICApOwp9CgpleHBvcnQgYXN5bmMgZnVuY3Rpb24gcmVtb3ZlUHJvZHVjdChwcm9kdWN0SWQpIHsKICBhd2FpdCBkZWxldGVEb2MoZG9jKGRiLCAicHJvZHVjdHMiLCBwcm9kdWN0SWQpKTsKfQoKLy8gQ2FycmVnYSBhcyAxMCBqb2lhcyBpbmljaWFpcyBubyBGaXJlc3RvcmUgKHByaW1laXJhIGF0aXZhw6fDo28pLgpleHBvcnQgYXN5bmMgZnVuY3Rpb24gc2VlZEZpcmVzdG9yZSgpIHsKICBmb3IgKGNvbnN0IHAgb2YgU0VFRF9QUk9EVUNUUykgewogICAgY29uc3QgeyBpZCwgLi4uZGF0YSB9ID0gcDsKICAgIGF3YWl0IHNldERvYyhkb2MoZGIsICJwcm9kdWN0cyIsIGlkKSwgewogICAgICAuLi5kYXRhLAogICAgICBjcmVhdGVkQXQ6IHNlcnZlclRpbWVzdGFtcCgpLAogICAgfSk7CiAgfQp9CgpleHBvcnQgYXN5bmMgZnVuY3Rpb24gdXBsb2FkUHJvZHVjdEltYWdlKHByb2R1Y3RJZCwgZmlsZSwga2luZCkgewogIC8vIGtpbmQ6ICJtYWluIiAoZm90byBkbyBwcm9kdXRvKSBvdSAid29yayIgKGZvdG8gZGUgdHJhYmFsaG8pLgogIGNvbnN0IHBhdGggPSBgcHJvZHVjdHMvJHtwcm9kdWN0SWR9LyR7a2luZH0tJHtEYXRlLm5vdygpfS0ke2ZpbGUubmFtZX1gOwogIGNvbnN0IHN0b3JhZ2VSZWYgPSByZWYoc3RvcmFnZSwgcGF0aCk7CiAgYXdhaXQgdXBsb2FkQnl0ZXMoc3RvcmFnZVJlZiwgZmlsZSk7CiAgcmV0dXJuIGdldERvd25sb2FkVVJMKHN0b3JhZ2VSZWYpOwp9CgpleHBvcnQgYXN5bmMgZnVuY3Rpb24gZGVsZXRlU3RvcmFnZUZpbGUodXJsKSB7CiAgdHJ5IHsKICAgIGF3YWl0IGRlbGV0ZU9iamVjdChyZWYoc3RvcmFnZSwgdXJsKSk7CiAgfSBjYXRjaCB7CiAgICAvLyBBIGZvdG8gcG9kZSBzZXIgZGF0YSBVUkkgb3UgasOhIHRlciBzaWRvIGFwYWdhZGE7IHNlZ3VlIHNlbSB0cmF2YXIuCiAgfQp9CgovLyBDb252ZXJ0ZSB1bSBhcnF1aXZvIGRlIGltYWdlbSBwYXJhIGRhdGEgVVJJICh1c2FkbyBxdWFuZG8gbyBTdG9yYWdlCi8vIGFpbmRhIG7Do28gZXN0w6EgYXRpdm86IGEgZm90byBmaWNhIHNhbHZhIGRlbnRybyBkbyBkb2N1bWVudG8gZG8gcHJvZHV0bykuCmV4cG9ydCBmdW5jdGlvbiBmaWxlVG9EYXRhVXJsKGZpbGUpIHsKICByZXR1cm4gbmV3IFByb21pc2UoKHJlc29sdmUsIHJlamVjdCkgPT4gewogICAgY29uc3QgcmVhZGVyID0gbmV3IEZpbGVSZWFkZXIoKTsKICAgIHJlYWRlci5vbmxvYWQgPSAoKSA9PiByZXNvbHZlKHJlYWRlci5yZXN1bHQpOwogICAgcmVhZGVyLm9uZXJyb3IgPSByZWplY3Q7CiAgICByZWFkZXIucmVhZEFzRGF0YVVSTChmaWxlKTsKICB9KTsKfQoKLy8gLS0tLS0tLS0tLSBJbXBvcnRhw6fDo28gZG8gZm9ybmVjZWRvciAoSW5maW5pdHkgUGllcmNpbmcpIC0tLS0tLS0tLS0KLy8gTyBzaXRlIGRvIGZvcm5lY2Vkb3Igw6kgU2hvcGlmeTogYSBww6FnaW5hIGRvIHByb2R1dG8gZW0gLmpzIGRldm9sdmUgdW0KLy8gSlNPTiBjb20gdMOtdHVsbywgZGVzY3Jpw6fDo28gKGNvbSBhcyBlc3BlY2lmaWNhw6fDtWVzKSwgaW1hZ2VucyBlIHZhcmlhbnRlcy4KLy8gQSBpbXBvcnRhw6fDo28gdGVudGEgYnVzY2FyIGVzc2UgSlNPTiBkaXJldG8gZG8gbmF2ZWdhZG9yLiBTZSBvIG5hdmVnYWRvcgovLyBibG9xdWVhciBwb3IgQ09SUywgYSBtZW5zYWdlbSBleHBsaWNhIGUgYSBHaXNlbGUgY2FkYXN0cmEgbWFudWFsLgpleHBvcnQgYXN5bmMgZnVuY3Rpb24gaW1wb3J0RnJvbVN1cHBsaWVyKHJhd1VybCkgewogIGNvbnN0IGNsZWFuID0gcmF3VXJsLnRyaW0oKS5yZXBsYWNlKC9cLyQvLCAiIik7CiAgaWYgKCFjbGVhbi5pbmNsdWRlcygiaW5maW5pdHlwaWVyY2luZy5jb20uYnIiKSkgewogICAgdGhyb3cgbmV3IEVycm9yKCJPIGxpbmsgcHJlY2lzYSBzZXIgZGUgdW0gcHJvZHV0byBkYSBJbmZpbml0eSBQaWVyY2luZy4iKTsKICB9CiAgY29uc3QgdXJsID0gY2xlYW4ucmVwbGFjZSgvXC5qcyQvLCAiIikucmVwbGFjZSgvXC5qc29uJC8sICIiKSArICIuanMiOwogIGxldCByZXM7CiAgdHJ5IHsKICAgIHJlcyA9IGF3YWl0IGZldGNoKHVybCk7CiAgfSBjYXRjaCB7CiAgICB0aHJvdyBuZXcgRXJyb3IoCiAgICAgICJPIG5hdmVnYWRvciBibG9xdWVvdSBhIGxlaXR1cmEgZG8gc2l0ZSBkbyBmb3JuZWNlZG9yIChDT1JTKS4gIiArCiAgICAgICAgIkNhZGFzdHJlIGEgam9pYSBtYW51YWxtZW50ZSBjb20gbm9tZSwgZm90byBlIGVzcGVjaWZpY2HDp8O1ZXMuIgogICAgKTsKICB9CiAgaWYgKCFyZXMub2spIHsKICAgIHRocm93IG5ldyBFcnJvcigKICAgICAgIk7Do28gY29uc2VndWkgbGVyIGVzc2UgbGluayBkbyBmb3JuZWNlZG9yLiBDb25maXJhIHNlIGEgcMOhZ2luYSBkbyBwcm9kdXRvIGV4aXN0ZS4iCiAgICApOwogIH0KICBjb25zdCBkYXRhID0gYXdhaXQgcmVzLmpzb24oKTsKICBjb25zdCBzcGVjcyA9IHBhcnNlU3BlY3NGcm9tSHRtbChkYXRhLmRlc2NyaXB0aW9uIHx8ICIiKTsKICBjb25zdCB2YXJpYW50cyA9IChkYXRhLnZhcmlhbnRzIHx8IFtdKS5tYXAoKHYpID0+ICh7CiAgICBsYWJlbDogdi5wdWJsaWNfdGl0bGUgfHwgdi50aXRsZSB8fCAiIiwKICAgIHNrdTogdi5za3UgfHwgIiIsCiAgICBzdXBwbGllclByaWNlQ2VudHM6IHR5cGVvZiB2LnByaWNlID09PSAibnVtYmVyIiA/IHYucHJpY2UgOiBudWxsLAogICAgaW1hZ2VVcmw6IHYuZmVhdHVyZWRfaW1hZ2UgPyB2LmZlYXR1cmVkX2ltYWdlLnNyYyA6IG51bGwsCiAgfSkpOwogIGNvbnN0IGltYWdlcyA9IChkYXRhLmltYWdlcyB8fCBbXSkubWFwKChzcmMpID0+CiAgICBzcmMuc3RhcnRzV2l0aCgiaHR0cCIpID8gc3JjIDogYGh0dHBzOiR7c3JjfWAKICApOwogIGNvbnN0IHNsdWcgPSAoZGF0YS5oYW5kbGUgfHwgYGltcG9ydGFkby0ke0RhdGUubm93KCl9YCkKICAgIC50b0xvd2VyQ2FzZSgpCiAgICAucmVwbGFjZSgvW15hLXowLTldKy9nLCAiLSIpCiAgICAucmVwbGFjZSgvXi18LSQvZywgIiIpOwogIHJldHVybiB7CiAgICBpZDogc2x1ZyB8fCBgaW1wb3J0YWRvLSR7RGF0ZS5ub3coKX1gLAogICAgbmFtZTogZGF0YS50aXRsZSB8fCAiSm9pYSBpbXBvcnRhZGEiLAogICAgY2F0ZWdvcnk6IChkYXRhLnR5cGUgfHwgIlBpZXJjaW5nIikudHJpbSgpIHx8ICJQaWVyY2luZyIsCiAgICBpbWFnZTogaW1hZ2VzWzBdIHx8ICIiLAogICAgcHJpY2VDZW50czogbnVsbCwKICAgIHBsYWNlbWVudEZlZUNlbnRzOiBudWxsLAogICAgcHJvbW9UZXh0OiAiIiwKICAgIG5vdGVzOiAiIiwKICAgIHNwZWNzLAogICAgdmFyaWFudHMsCiAgICB3b3JrUGhvdG9zOiBbXSwKICAgIHNvdXJjZVVybDogY2xlYW4sCiAgICBzdXBwbGllck1pblByaWNlQ2VudHM6CiAgICAgIHR5cGVvZiBkYXRhLnByaWNlX21pbiA9PT0gIm51bWJlciIgPyBkYXRhLnByaWNlX21pbiA6IG51bGwsCiAgICBvcmRlcjogRGF0ZS5ub3coKSwKICB9Owp9CgpmdW5jdGlvbiBwYXJzZVNwZWNzRnJvbUh0bWwoaHRtbCkgewogIGNvbnN0IHRleHQgPSBodG1sCiAgICAucmVwbGFjZSgvPGJyXHMqXC8/Pi9naSwgIlxuIikKICAgIC5yZXBsYWNlKC88XC9oXGQ+fDxcL3A+fDxcL2xpPi9naSwgIlxuIikKICAgIC5yZXBsYWNlKC88W14+XSs+L2csICIiKQogICAgLnJlcGxhY2UoLyZuYnNwOy9nLCAiICIpCiAgICAucmVwbGFjZSgvJmFtcDsvZywgIiYiKTsKICByZXR1cm4gdGV4dAogICAgLnNwbGl0KCJcbiIpCiAgICAubWFwKChsaW5lKSA9PiBsaW5lLnJlcGxhY2UoL15b4oCTXC3igKJcc10rLywgIiIpLnRyaW0oKSkKICAgIC5maWx0ZXIoKGxpbmUpID0+IGxpbmUubGVuZ3RoID4gMSAmJiBsaW5lLmxlbmd0aCA8IDIwMCk7Cn0K
+// Acesso ao Firestore / Storage e importação do fornecedor.
+// Sem Firebase configurado, estas funções não são chamadas: o site usa as
+// joias iniciais embutidas e a admin fica em modo de ativação.
+import {
+  collection,
+  doc,
+  setDoc,
+  updateDoc,
+  deleteDoc,
+  onSnapshot,
+  query,
+  orderBy,
+  serverTimestamp,
+} from "firebase/firestore";
+import {
+  ref,
+  uploadBytes,
+  getDownloadURL,
+  deleteObject,
+} from "firebase/storage";
+import { db, storage } from "./config";
+import { SEED_PRODUCTS } from "../data/seed";
+
+export function subscribeProducts(callback) {
+  const q = query(collection(db, "products"), orderBy("order", "asc"));
+  return onSnapshot(
+    q,
+    (snap) => {
+      const items = snap.docs.map((d) => ({ id: d.id, ...d.data() }));
+      callback(items);
+    },
+    () => callback(SEED_PRODUCTS)
+  );
+}
+
+export async function saveProduct(product) {
+  const { id, ...data } = product;
+  await setDoc(
+    doc(db, "products", id),
+    { ...data, updatedAt: serverTimestamp() },
+    { merge: true }
+  );
+}
+
+export async function removeProduct(productId) {
+  await deleteDoc(doc(db, "products", productId));
+}
+
+// Carrega as 10 joias iniciais no Firestore (primeira ativação).
+export async function seedFirestore() {
+  for (const p of SEED_PRODUCTS) {
+    const { id, ...data } = p;
+    await setDoc(doc(db, "products", id), {
+      ...data,
+      createdAt: serverTimestamp(),
+    });
+  }
+}
+
+export async function uploadProductImage(productId, file, kind) {
+  // kind: "main" (foto do produto) ou "work" (foto de trabalho).
+  const path = `products/${productId}/${kind}-${Date.now()}-${file.name}`;
+  const storageRef = ref(storage, path);
+  await uploadBytes(storageRef, file);
+  return getDownloadURL(storageRef);
+}
+
+export async function deleteStorageFile(url) {
+  try {
+    await deleteObject(ref(storage, url));
+  } catch {
+    // A foto pode ser data URI ou já ter sido apagada; segue sem travar.
+  }
+}
+
+// Converte um arquivo de imagem para data URI (usado quando o Storage
+// ainda não está ativo: a foto fica salva dentro do documento do produto).
+export function fileToDataUrl(file) {
+  return new Promise((resolve, reject) => {
+    const reader = new FileReader();
+    reader.onload = () => resolve(reader.result);
+    reader.onerror = reject;
+    reader.readAsDataURL(file);
+  });
+}
+
+// ---------- Importação do fornecedor (Infinity Piercing) ----------
+// O site do fornecedor é Shopify: a página do produto em .js devolve um
+// JSON com título, descrição (com as especificações), imagens e variantes.
+// A importação tenta buscar esse JSON direto do navegador. Se o navegador
+// bloquear por CORS, a mensagem explica e a Gisele cadastra manual.
+export async function importFromSupplier(rawUrl) {
+  const clean = rawUrl.trim().replace(/\/$/, "");
+  if (!clean.includes("infinitypiercing.com.br")) {
+    throw new Error("O link precisa ser de um produto da Infinity Piercing.");
+  }
+  const url = clean.replace(/\.js$/, "").replace(/\.json$/, "") + ".js";
+  let res;
+  try {
+    res = await fetch(url);
+  } catch {
+    throw new Error(
+      "O navegador bloqueou a leitura do site do fornecedor (CORS). " +
+        "Cadastre a joia manualmente com nome, foto e especificações."
+    );
+  }
+  if (!res.ok) {
+    throw new Error(
+      "Não consegui ler esse link do fornecedor. Confira se a página do produto existe."
+    );
+  }
+  const data = await res.json();
+  const specs = parseSpecsFromHtml(data.description || "");
+  const variants = (data.variants || []).map((v) => ({
+    label: v.public_title || v.title || "",
+    sku: v.sku || "",
+    supplierPriceCents: typeof v.price === "number" ? v.price : null,
+    imageUrl: v.featured_image ? v.featured_image.src : null,
+  }));
+  const images = (data.images || []).map((src) =>
+    src.startsWith("http") ? src : `https:${src}`
+  );
+  const slug = (data.handle || `importado-${Date.now()}`)
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, "-")
+    .replace(/^-|-$/g, "");
+  return {
+    id: slug || `importado-${Date.now()}`,
+    name: data.title || "Joia importada",
+    category: (data.type || "Piercing").trim() || "Piercing",
+    image: images[0] || "",
+    priceCents: null,
+    placementFeeCents: null,
+    promoText: "",
+    notes: "",
+    specs,
+    variants,
+    workPhotos: [],
+    sourceUrl: clean,
+    supplierMinPriceCents:
+      typeof data.price_min === "number" ? data.price_min : null,
+    order: Date.now(),
+  };
+}
+
+function parseSpecsFromHtml(html) {
+  const text = html
+    .replace(/<br\s*\/?>/gi, "\n")
+    .replace(/<\/h\d>|<\/p>|<\/li>/gi, "\n")
+    .replace(/<[^>]+>/g, "")
+    .replace(/&nbsp;/g, " ")
+    .replace(/&amp;/g, "&");
+  return text
+    .split("\n")
+    .map((line) => line.replace(/^[–\-•\s]+/, "").trim())
+    .filter((line) => line.length > 1 && line.length < 200);
+}

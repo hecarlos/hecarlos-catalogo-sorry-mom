@@ -1,1 +1,36 @@
-Ly8gQ29uZmlndXJhw6fDo28gZG8gRmlyZWJhc2Ug4oCUIGlndWFsIGFvIG1vZGVsbyBkbyBhcHAgZGEgY2FzYSAoYXBwLWRhLWNhc2EpLgovLyBBcyBjcmVkZW5jaWFpcyB2w6ptIGRhcyB2YXJpw6F2ZWlzIFZJVEVfRklSRUJBU0VfKiBkbyBhcnF1aXZvIC5lbnYKLy8gKGNvcGllIC5lbnYuZXhhbXBsZSBwYXJhIC5lbnYpLiBOVU5DQSBzdWJhIG8gLmVudiBwYXJhIG8gR2l0SHViLgovLyBTZW0gbyAuZW52IHByZWVuY2hpZG8gbyBzaXRlIGZ1bmNpb25hIGVtIG1vZG8gY2F0w6Fsb2dvLCBjb20gYXMgMTAgam9pYXMKLy8gaW5pY2lhaXMgZW1idXRpZGFzLCBlIGEgw6FyZWEgZGEgYWRtaW4gbW9zdHJhIG8gcGFzc28gYSBwYXNzbyBkZSBhdGl2YcOnw6NvLgppbXBvcnQgeyBpbml0aWFsaXplQXBwIH0gZnJvbSAiZmlyZWJhc2UvYXBwIjsKaW1wb3J0IHsgZ2V0QXV0aCB9IGZyb20gImZpcmViYXNlL2F1dGgiOwppbXBvcnQgeyBnZXRGaXJlc3RvcmUgfSBmcm9tICJmaXJlYmFzZS9maXJlc3RvcmUiOwppbXBvcnQgeyBnZXRTdG9yYWdlIH0gZnJvbSAiZmlyZWJhc2Uvc3RvcmFnZSI7Cgpjb25zdCBmaXJlYmFzZUNvbmZpZyA9IHsKICBhcGlLZXk6IGltcG9ydC5tZXRhLmVudi5WSVRFX0ZJUkVCQVNFX0FQSV9LRVkgfHwgIiIsCiAgYXV0aERvbWFpbjogaW1wb3J0Lm1ldGEuZW52LlZJVEVfRklSRUJBU0VfQVVUSF9ET01BSU4gfHwgIiIsCiAgcHJvamVjdElkOiBpbXBvcnQubWV0YS5lbnYuVklURV9GSVJFQkFTRV9QUk9KRUNUX0lEIHx8ICIiLAogIHN0b3JhZ2VCdWNrZXQ6IGltcG9ydC5tZXRhLmVudi5WSVRFX0ZJUkVCQVNFX1NUT1JBR0VfQlVDS0VUIHx8ICIiLAogIG1lc3NhZ2luZ1NlbmRlcklkOiBpbXBvcnQubWV0YS5lbnYuVklURV9GSVJFQkFTRV9NRVNTQUdJTkdfU0VOREVSX0lEIHx8ICIiLAogIGFwcElkOiBpbXBvcnQubWV0YS5lbnYuVklURV9GSVJFQkFTRV9BUFBfSUQgfHwgIiIsCn07CgpleHBvcnQgY29uc3QgZmlyZWJhc2VDb25maWd1cmVkID0gQm9vbGVhbigKICBmaXJlYmFzZUNvbmZpZy5hcGlLZXkgJiYgZmlyZWJhc2VDb25maWcucHJvamVjdElkCik7CgpsZXQgYXBwID0gbnVsbDsKbGV0IGF1dGggPSBudWxsOwpsZXQgZGIgPSBudWxsOwpsZXQgc3RvcmFnZSA9IG51bGw7CgppZiAoZmlyZWJhc2VDb25maWd1cmVkKSB7CiAgYXBwID0gaW5pdGlhbGl6ZUFwcChmaXJlYmFzZUNvbmZpZyk7CiAgYXV0aCA9IGdldEF1dGgoYXBwKTsKICBkYiA9IGdldEZpcmVzdG9yZShhcHApOwogIHN0b3JhZ2UgPSBnZXRTdG9yYWdlKGFwcCk7Cn0KCmV4cG9ydCB7IGFwcCwgYXV0aCwgZGIsIHN0b3JhZ2UgfTsK
+// Configuração do Firebase — igual ao modelo do app da casa (app-da-casa).
+// As credenciais vêm das variáveis VITE_FIREBASE_* do arquivo .env
+// (copie .env.example para .env). NUNCA suba o .env para o GitHub.
+// Sem o .env preenchido o site funciona em modo catálogo, com as 10 joias
+// iniciais embutidas, e a área da admin mostra o passo a passo de ativação.
+import { initializeApp } from "firebase/app";
+import { getAuth } from "firebase/auth";
+import { getFirestore } from "firebase/firestore";
+import { getStorage } from "firebase/storage";
+
+const firebaseConfig = {
+  apiKey: import.meta.env.VITE_FIREBASE_API_KEY || "",
+  authDomain: import.meta.env.VITE_FIREBASE_AUTH_DOMAIN || "",
+  projectId: import.meta.env.VITE_FIREBASE_PROJECT_ID || "",
+  storageBucket: import.meta.env.VITE_FIREBASE_STORAGE_BUCKET || "",
+  messagingSenderId: import.meta.env.VITE_FIREBASE_MESSAGING_SENDER_ID || "",
+  appId: import.meta.env.VITE_FIREBASE_APP_ID || "",
+};
+
+export const firebaseConfigured = Boolean(
+  firebaseConfig.apiKey && firebaseConfig.projectId
+);
+
+let app = null;
+let auth = null;
+let db = null;
+let storage = null;
+
+if (firebaseConfigured) {
+  app = initializeApp(firebaseConfig);
+  auth = getAuth(app);
+  db = getFirestore(app);
+  storage = getStorage(app);
+}
+
+export { app, auth, db, storage };

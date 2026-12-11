@@ -1,1 +1,92 @@
-IyBTb3JyeSBNb20g4oCUIENhdMOhbG9nbyBkZSBQaWVyY2luZ3MKClNpdGUgcHLDs3ByaW8gZG8gZXN0w7pkaW8gKipTb3JyeSBNb20qKiAoVGF0dG9vIOKAoiBQaWVyY2luZywgc2luY2UgMjAxOCksCmluZGVwZW5kZW50ZSBkbyBNdXNlOiBww6FnaW5hIHDDumJsaWNhIHF1ZSBhcyBjbGllbnRlcyBhYnJlbSBwZWxvIFdoYXRzQXBwCm91IEluc3RhZ3JhbSwgZSDDoXJlYSBkYSBhZG1pbmlzdHJhZG9yYSBwYXJhIGEgR2lzZWxlIGVkaXRhciB0dWRvIHNvemluaGEuCgotICoqUMO6YmxpY286KiogYXMgMTAgam9pYXMgY29tIGZvdG8gZG8gcHJvZHV0bywgbm9tZSwgZXNwZWNpZmljYcOnw7VlcyBlCiAgcHJlw6dvICjigJxQcmXDp28gc29iIGNvbnN1bHRh4oCdIGVucXVhbnRvIG7Do28gZGVmaW5pZG8pLiBDbGljYXIgbnVtYSBqb2lhIGFicmUKICBvIGRldGFsaGUuIEJvdMOjbyBkZSBXaGF0c0FwcDogKiooNTEpIDk5MzYzLTc5OTUqKi4KLSAqKkFkbWluOioqIGxvZ2luIHPDsyBkYSBHaXNlbGUgKGBwZXJlaXJhZ2lzZWxlOTg4QGdtYWlsLmNvbWApLiBFbGEgZWRpdGEKICBwcmXDp28sIHRheGEgZGUgY29sb2Nhw6fDo28sIHByb21vw6fDo28sIG9ic2VydmHDp8O1ZXMsIGVzcGVjaWZpY2HDp8O1ZXMsIGFkaWNpb25hCiAgb3UgcmVtb3ZlIGpvaWFzLCB0cm9jYSBhIGZvdG8gZG8gcHJvZHV0byBlIGFkaWNpb25hIGF0w6kgNCBmb3RvcyBkZQogIHRyYWJhbGhvIHBvciBqb2lhLiBUdWRvIHNhbHZvIG5vIEZpcmVzdG9yZSBlIHZpc8OtdmVsIHBhcmEgYXMgY2xpZW50ZXMKICBuYSBob3JhLgotICoqSW1wb3J0YXIgZG8gZm9ybmVjZWRvcjoqKiBuYSDDoXJlYSBkYSBhZG1pbiwgY29sZSBvIGxpbmsgZGUgdW0gcHJvZHV0bwogIGRhIEluZmluaXR5IFBpZXJjaW5nIGUgbyBzaXRlIHB1eGEgZm90bywgZXNwZWNpZmljYcOnw7VlcyBlIHZhcmlhw6fDtWVzCiAgKG8gcHJlw6dvIGRvIGZvcm5lY2Vkb3Igw6kgc8OzIHJlZmVyw6puY2lhKS4KCiMjIFZpc3VhbAoKUGFsZXRhIG9maWNpYWwgdGlyYWRhIGRhIGxvZ28gZG8gZXN0w7pkaW86IGZ1bmRvIHByZXRvLCB0ZXh0byBicmFuY28gZW0Kc2VyaWZhZGEgKOKAnFNPUlJZIE1PTeKAnSksIGRldGFsaGVzIG5lb24gcm9zYSBlIGF6dWwgZGFzIG3Do29zLCBlIGEgaW1hZ2VtIGRhCmxvZ28gbm8gY2FiZcOnYWxoby4KCiMjIFRlY25vbG9naWFzICh0dWRvIGdyYXR1aXRvKQoKUmVhY3QgKyBWaXRlICsgRmlyZWJhc2UgKEF1dGhlbnRpY2F0aW9uLCBGaXJlc3RvcmUgZSBTdG9yYWdlLCBwbGFubwpTcGFyayBncmF0dWl0bykuIEhvc3BlZGFnZW06IEdpdEh1YiBQYWdlcyAoZ3LDoXRpcykgb3UgRmlyZWJhc2UgSG9zdGluZwooZ3LDoXRpcykuIE5lbmh1bSBzZXJ2acOnbyBwYWdvLgoKIyMgQXRpdmFyIG8gbG9naW4gZSBhIGVkacOnw6NvIChwYXNzbyDDum5pY28sIGZlaXRvIHVtYSB2ZXopCgpPIHNpdGUgasOhIGZ1bmNpb25hIHNlbSBpc3RvLCBtb3N0cmFuZG8gYXMgMTAgam9pYXMgaW5pY2lhaXMuIFBhcmEgYQpHaXNlbGUgY29uc2VndWlyIGVudHJhciBlIGVkaXRhciwgw6kgcHJlY2lzbyBjcmlhciBvIHByb2pldG8gbm8gRmlyZWJhc2UK4oCUIGlzdG8gw6kgZmVpdG8gbm8gbmF2ZWdhZG9yLCBubyBjb25zb2xlIGRvIEdvb2dsZSwgZSBuw6NvIGTDoSBwYXJhIGZhemVyCnBvciBhcXVpOgoKMS4gRW0gW2NvbnNvbGUuZmlyZWJhc2UuZ29vZ2xlLmNvbV0oaHR0cHM6Ly9jb25zb2xlLmZpcmViYXNlLmdvb2dsZS5jb20pLAogICBjcmllIHVtIHByb2pldG8gKG5vbWUgc3VnZXJpZG86IGBzb3JyeS1tb20tY2F0YWxvZ29gKSwgcGxhbm8gU3BhcmsKICAgKGdyYXR1aXRvKS4gTsOjbyBhdGl2ZSBuYWRhIHBhZ28uCjIuICoqQXV0aGVudGljYXRpb24gPiBTaWduLWluIG1ldGhvZDoqKiBhdGl2ZSDigJxFLW1haWwvc2VuaGHigJ0uCjMuICoqQXV0aGVudGljYXRpb24gPiBVc2VycyA+IEFkZCB1c2VyOioqIGNyaWUgbyB1c3XDoXJpbwogICBgcGVyZWlyYWdpc2VsZTk4OEBnbWFpbC5jb21gIGNvbSB1bWEgc2VuaGEgcHJvdmlzw7NyaWEgZXNjb2xoaWRhIHBvcgogICB2b2PDqi4gQW5vdGUtYSBudW0gbHVnYXIgc2VndXJvIGUgcGFzc2Ugc8OzIHBhcmEgYSBHaXNlbGUuCjQuICoqRmlyZXN0b3JlIERhdGFiYXNlID4gQ3JlYXRlIGRhdGFiYXNlOioqIG1vZG8gZGUgcHJvZHXDp8OjbywgcmVnacOjbwogICBgc291dGhhbWVyaWNhLWVhc3QxYCAoU8OjbyBQYXVsbykuIERlcG9pcyBwdWJsaXF1ZSBhcyByZWdyYXMgZGVzdGUKICAgcmVwb3NpdMOzcmlvIChgZmlyZXN0b3JlLnJ1bGVzYCkg4oCUIHBlbG8gY29uc29sZSBvdSBjb20KICAgYGZpcmViYXNlIGRlcGxveSAtLW9ubHkgZmlyZXN0b3JlOnJ1bGVzYC4KNS4gKipTdG9yYWdlOioqIGF0aXZlIGUgcHVibGlxdWUgYXMgcmVncmFzIChgc3RvcmFnZS5ydWxlc2ApLgo2LiAqKkNvbmZpZ3VyYcOnw7VlcyBkbyBwcm9qZXRvID4gU2V1cyBhcHBzID4gV2ViOioqIGNyaWUgdW0gYXBwIFdlYiBlCiAgIGNvcGllIG9zIHZhbG9yZXMgcGFyYSB1bSBhcnF1aXZvIGAuZW52YCAodmVqYSBgLmVudi5leGFtcGxlYCkuCjcuIE5hIMOhcmVhIGRhIGFkbWluLCBjbGlxdWUgZW0gKirigJxDYXJyZWdhciBhcyAxMCBqb2lhcyBpbmljaWFpc+KAnSoqIHBhcmEKICAgZ3JhdmFyIGFzIDEwIGpvaWFzIG5vIEZpcmVzdG9yZS4KOC4gKipBIEdpc2VsZSB0cm9jYSBhIHNlbmhhIG5vIHByaW1laXJvIGFjZXNzbzoqKiBuYSDDoXJlYSBkYSBhZG1pbiwgZW0KICAg4oCcVHJvY2FyIG1pbmhhIHNlbmhh4oCdLCBlbGEgaW5mb3JtYSBhIHNlbmhhIHByb3Zpc8OzcmlhIGUgZGVmaW5lIGEgc2VuaGEKICAgZGVsYS4gQSBzZW5oYSBwcm92aXPDs3JpYSBuw6NvIGZpY2EgZXNjcml0YSBlbSBuZW5odW0gbHVnYXIgZG8gc2l0ZS4KClBhcmEgbyBzaXRlIHB1YmxpY2FkbyB1c2FyIG8gRmlyZWJhc2UsIGNhZGFzdHJlIG9zIG1lc21vcyB2YWxvcmVzIGRvCmAuZW52YCBjb21vIHNlZ3JlZG9zIGRvIHJlcG9zaXTDs3JpbyBlbSAqKlNldHRpbmdzID4gU2VjcmV0cyBhbmQKdmFyaWFibGVzID4gQWN0aW9ucyoqIChgVklURV9GSVJFQkFTRV9BUElfS0VZYCwgYFZJVEVfRklSRUJBU0VfQVVUSF9ET01BSU5gLApgVklURV9GSVJFQkFTRV9QUk9KRUNUX0lEYCwgYFZJVEVfRklSRUJBU0VfU1RPUkFHRV9CVUNLRVRgLApgVklURV9GSVJFQkFTRV9NRVNTQUdJTkdfU0VOREVSX0lEYCwgYFZJVEVfRklSRUJBU0VfQVBQX0lEYCkgZSBmYcOnYSB1bQpub3ZvIHB1c2gg4oCUIG8gZGVwbG95IGRvIEdpdEh1YiBQYWdlcyByb2RhIHNvemluaG8uCgojIyBQdWJsaWNhciBubyBHaXRIdWIgUGFnZXMKCjEuIENyaWUgbyByZXBvc2l0w7NyaW8gYGhlY2FybG9zL2NhdGFsb2dvLXNvcnJ5LW1vbWAgKHDDumJsaWNvLCBwYXJhIG8KICAgUGFnZXMgZ3JhdHVpdG8pIGUgc3ViYSBlc3RlcyBhcnF1aXZvcyBuYSBicmFuY2ggYG1haW5gLgoyLiBFbSAqKlNldHRpbmdzID4gUGFnZXMgPiBCdWlsZCBhbmQgZGVwbG95bWVudCoqLCBlc2NvbGhhCiAgICoqR2l0SHViIEFjdGlvbnMqKiBjb21vIGZvbnRlLgozLiBPIHdvcmtmbG93IGAuZ2l0aHViL3dvcmtmbG93cy9kZXBsb3ktcGFnZXMueW1sYCBmYXogbyBidWlsZCBlIHB1YmxpY2EKICAgYSBjYWRhIHB1c2ggbmEgYG1haW5gLiBPIGVuZGVyZcOnbyBmaWNhCiAgIGBodHRwczovL2hlY2FybG9zLmdpdGh1Yi5pby9jYXRhbG9nby1zb3JyeS1tb20vYC4KCiMjIFJvZGFyIG5vIGNvbXB1dGFkb3IKCmBgYGJhc2gKbnBtIGluc3RhbGwKY3AgLmVudi5leGFtcGxlIC5lbnYgICAjIHByZWVuY2hlciBjb20gYXMgY2hhdmVzIGRvIEZpcmViYXNlIChvcGNpb25hbCkKbnBtIHJ1biBkZXYKYGBgCgojIyBBcnF1aXZvcyBwcmluY2lwYWlzCgotIGBzcmMvZGF0YS9zZWVkLmpzYCDigJQgYXMgMTAgam9pYXMgaW5pY2lhaXMgKG5vbWUsIGVzcGVjaWZpY2HDp8O1ZXMsIHByZcOnbyB2YXppbykuCi0gYHNyYy9kYXRhL2ltYWdlcy5qc2Ag4oCUIGxvZ28gZSBmb3RvcyBkb3MgcHJvZHV0b3MgZW1idXRpZGFzIChhIG1hcmNhCiAgZOKAmcOhZ3VhIFNPUlJZIE1PTSBkYXMgZm90b3Mgw6kgYSBtYXJjYSBkbyBlc3TDumRpbyBlIGZvaSBtYW50aWRhKS4KLSBgc3JjL2NvbXBvbmVudHMvQ2F0YWxvZy5qc3hgIOKAlCBww6FnaW5hIHDDumJsaWNhIGUgZGV0YWxoZSBkYSBqb2lhLgotIGBzcmMvY29tcG9uZW50cy9BZG1pbi5qc3hgIOKAlCBsb2dpbiwgZWRpw6fDo28sIGltcG9ydGHDp8OjbyBkbyBmb3JuZWNlZG9yIGUKICB0cm9jYSBkZSBzZW5oYS4KLSBgc3JjL2ZpcmViYXNlL2Ag4oCUIGNvbmZpZ3VyYcOnw6NvLCBhY2Vzc28gYW8gRmlyZXN0b3JlL1N0b3JhZ2UgZSBpbXBvcnRhw6fDo28uCi0gYGZpcmVzdG9yZS5ydWxlc2AgLyBgc3RvcmFnZS5ydWxlc2Ag4oCUIHPDsyBhIEdpc2VsZSBlc2NyZXZlOyB0b2RvIG11bmRvIGzDqi4K
+# Sorry Mom — Catálogo de Piercings
+
+Site próprio do estúdio **Sorry Mom** (Tattoo • Piercing, since 2018),
+independente do Muse: página pública que as clientes abrem pelo WhatsApp
+ou Instagram, e área da administradora para a Gisele editar tudo sozinha.
+
+- **Público:** as 10 joias com foto do produto, nome, especificações e
+  preço (“Preço sob consulta” enquanto não definido). Clicar numa joia abre
+  o detalhe. Botão de WhatsApp: **(51) 99363-7995**.
+- **Admin:** login só da Gisele (`pereiragisele988@gmail.com`). Ela edita
+  preço, taxa de colocação, promoção, observações, especificações, adiciona
+  ou remove joias, troca a foto do produto e adiciona até 4 fotos de
+  trabalho por joia. Tudo salvo no Firestore e visível para as clientes
+  na hora.
+- **Importar do fornecedor:** na área da admin, cole o link de um produto
+  da Infinity Piercing e o site puxa foto, especificações e variações
+  (o preço do fornecedor é só referência).
+
+## Visual
+
+Paleta oficial tirada da logo do estúdio: fundo preto, texto branco em
+serifada (“SORRY MOM”), detalhes neon rosa e azul das mãos, e a imagem da
+logo no cabeçalho.
+
+## Tecnologias (tudo gratuito)
+
+React + Vite + Firebase (Authentication, Firestore e Storage, plano
+Spark gratuito). Hospedagem: GitHub Pages (grátis) ou Firebase Hosting
+(grátis). Nenhum serviço pago.
+
+## Ativar o login e a edição (passo único, feito uma vez)
+
+O site já funciona sem isto, mostrando as 10 joias iniciais. Para a
+Gisele conseguir entrar e editar, é preciso criar o projeto no Firebase
+— isto é feito no navegador, no console do Google, e não dá para fazer
+por aqui:
+
+1. Em [console.firebase.google.com](https://console.firebase.google.com),
+   crie um projeto (nome sugerido: `sorry-mom-catalogo`), plano Spark
+   (gratuito). Não ative nada pago.
+2. **Authentication > Sign-in method:** ative “E-mail/senha”.
+3. **Authentication > Users > Add user:** crie o usuário
+   `pereiragisele988@gmail.com` com uma senha provisória escolhida por
+   você. Anote-a num lugar seguro e passe só para a Gisele.
+4. **Firestore Database > Create database:** modo de produção, região
+   `southamerica-east1` (São Paulo). Depois publique as regras deste
+   repositório (`firestore.rules`) — pelo console ou com
+   `firebase deploy --only firestore:rules`.
+5. **Storage:** ative e publique as regras (`storage.rules`).
+6. **Configurações do projeto > Seus apps > Web:** crie um app Web e
+   copie os valores para um arquivo `.env` (veja `.env.example`).
+7. Na área da admin, clique em **“Carregar as 10 joias iniciais”** para
+   gravar as 10 joias no Firestore.
+8. **A Gisele troca a senha no primeiro acesso:** na área da admin, em
+   “Trocar minha senha”, ela informa a senha provisória e define a senha
+   dela. A senha provisória não fica escrita em nenhum lugar do site.
+
+Para o site publicado usar o Firebase, cadastre os mesmos valores do
+`.env` como segredos do repositório em **Settings > Secrets and
+variables > Actions** (`VITE_FIREBASE_API_KEY`, `VITE_FIREBASE_AUTH_DOMAIN`,
+`VITE_FIREBASE_PROJECT_ID`, `VITE_FIREBASE_STORAGE_BUCKET`,
+`VITE_FIREBASE_MESSAGING_SENDER_ID`, `VITE_FIREBASE_APP_ID`) e faça um
+novo push — o deploy do GitHub Pages roda sozinho.
+
+## Publicar no GitHub Pages
+
+1. Crie o repositório `hecarlos/catalogo-sorry-mom` (público, para o
+   Pages gratuito) e suba estes arquivos na branch `main`.
+2. Em **Settings > Pages > Build and deployment**, escolha
+   **GitHub Actions** como fonte.
+3. O workflow `.github/workflows/deploy-pages.yml` faz o build e publica
+   a cada push na `main`. O endereço fica
+   `https://hecarlos.github.io/catalogo-sorry-mom/`.
+
+## Rodar no computador
+
+```bash
+npm install
+cp .env.example .env   # preencher com as chaves do Firebase (opcional)
+npm run dev
+```
+
+## Arquivos principais
+
+- `src/data/seed.js` — as 10 joias iniciais (nome, especificações, preço vazio).
+- `src/data/images.js` — logo e fotos dos produtos embutidas (a marca
+  d’água SORRY MOM das fotos é a marca do estúdio e foi mantida).
+- `src/components/Catalog.jsx` — página pública e detalhe da joia.
+- `src/components/Admin.jsx` — login, edição, importação do fornecedor e
+  troca de senha.
+- `src/firebase/` — configuração, acesso ao Firestore/Storage e importação.
+- `firestore.rules` / `storage.rules` — só a Gisele escreve; todo mundo lê.

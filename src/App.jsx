@@ -1,1 +1,30 @@
-aW1wb3J0IHsgdXNlRWZmZWN0LCB1c2VTdGF0ZSB9IGZyb20gInJlYWN0IjsKaW1wb3J0IENhdGFsb2cgZnJvbSAiLi9jb21wb25lbnRzL0NhdGFsb2cuanN4IjsKaW1wb3J0IEFkbWluIGZyb20gIi4vY29tcG9uZW50cy9BZG1pbi5qc3giOwppbXBvcnQgeyBTRUVEX1BST0RVQ1RTIH0gZnJvbSAiLi9kYXRhL3NlZWQiOwppbXBvcnQgeyBmaXJlYmFzZUNvbmZpZ3VyZWQgfSBmcm9tICIuL2ZpcmViYXNlL2NvbmZpZyI7CmltcG9ydCB7IHN1YnNjcmliZVByb2R1Y3RzIH0gZnJvbSAiLi9maXJlYmFzZS9jYXRhbG9nIjsKCi8vIFNlbSBGaXJlYmFzZSBjb25maWd1cmFkbywgbyBjYXTDoWxvZ28gbW9zdHJhIGFzIDEwIGpvaWFzIGluaWNpYWlzCi8vIGVtYnV0aWRhcyBubyBzaXRlLiBDb20gRmlyZWJhc2UsIGzDqiBlIGVzY3V0YSBhIGNvbGXDp8OjbyAicHJvZHVjdHMiIOKAlAovLyBxdWFscXVlciBlZGnDp8OjbyBkYSBHaXNlbGUgYXBhcmVjZSBwYXJhIGFzIGNsaWVudGVzIG5hIGhvcmEuCmV4cG9ydCBkZWZhdWx0IGZ1bmN0aW9uIEFwcCgpIHsKICBjb25zdCBbdmlldywgc2V0Vmlld10gPSB1c2VTdGF0ZSgiY2F0YWxvZyIpOwogIGNvbnN0IFtwcm9kdWN0cywgc2V0UHJvZHVjdHNdID0gdXNlU3RhdGUoU0VFRF9QUk9EVUNUUyk7CgogIHVzZUVmZmVjdCgoKSA9PiB7CiAgICBpZiAoIWZpcmViYXNlQ29uZmlndXJlZCkgcmV0dXJuIHVuZGVmaW5lZDsKICAgIHJldHVybiBzdWJzY3JpYmVQcm9kdWN0cygoaXRlbXMpID0+IHsKICAgICAgc2V0UHJvZHVjdHMoaXRlbXMubGVuZ3RoID4gMCA/IGl0ZW1zIDogU0VFRF9QUk9EVUNUUyk7CiAgICB9KTsKICB9LCBbXSk7CgogIGNvbnN0IHNvcnRlZCA9IFsuLi5wcm9kdWN0c10uc29ydCgKICAgIChhLCBiKSA9PiAoYS5vcmRlciA/PyAwKSAtIChiLm9yZGVyID8/IDApCiAgKTsKCiAgaWYgKHZpZXcgPT09ICJhZG1pbiIpIHsKICAgIHJldHVybiA8QWRtaW4gcHJvZHVjdHM9e3NvcnRlZH0gb25CYWNrPXsoKSA9PiBzZXRWaWV3KCJjYXRhbG9nIil9IC8+OwogIH0KICByZXR1cm4gPENhdGFsb2cgcHJvZHVjdHM9e3NvcnRlZH0gb25BZG1pbj17KCkgPT4gc2V0VmlldygiYWRtaW4iKX0gLz47Cn0K
+import { useEffect, useState } from "react";
+import Catalog from "./components/Catalog.jsx";
+import Admin from "./components/Admin.jsx";
+import { SEED_PRODUCTS } from "./data/seed";
+import { firebaseConfigured } from "./firebase/config";
+import { subscribeProducts } from "./firebase/catalog";
+
+// Sem Firebase configurado, o catálogo mostra as 10 joias iniciais
+// embutidas no site. Com Firebase, lê e escuta a coleção "products" —
+// qualquer edição da Gisele aparece para as clientes na hora.
+export default function App() {
+  const [view, setView] = useState("catalog");
+  const [products, setProducts] = useState(SEED_PRODUCTS);
+
+  useEffect(() => {
+    if (!firebaseConfigured) return undefined;
+    return subscribeProducts((items) => {
+      setProducts(items.length > 0 ? items : SEED_PRODUCTS);
+    });
+  }, []);
+
+  const sorted = [...products].sort(
+    (a, b) => (a.order ?? 0) - (b.order ?? 0)
+  );
+
+  if (view === "admin") {
+    return <Admin products={sorted} onBack={() => setView("catalog")} />;
+  }
+  return <Catalog products={sorted} onAdmin={() => setView("admin")} />;
+}

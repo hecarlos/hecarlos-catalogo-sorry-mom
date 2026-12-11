@@ -1,1 +1,9 @@
-aW1wb3J0IHsgZGVmaW5lQ29uZmlnIH0gZnJvbSAidml0ZSI7CmltcG9ydCByZWFjdCBmcm9tICJAdml0ZWpzL3BsdWdpbi1yZWFjdCI7CgovLyBCYXNlIHJlbGF0aXZhICguLykgcGFyYSBmdW5jaW9uYXIgdGFudG8gbm8gRmlyZWJhc2UgSG9zdGluZyBxdWFudG8gbm8KLy8gR2l0SHViIFBhZ2VzLCBzZW0gZGVwZW5kZXIgZG8gbm9tZSBkbyByZXBvc2l0w7NyaW8gbmEgVVJMLgpleHBvcnQgZGVmYXVsdCBkZWZpbmVDb25maWcoewogIHBsdWdpbnM6IFtyZWFjdCgpXSwKICBiYXNlOiAiLi8iLAp9KTsK
+import { defineConfig } from "vite";
+import react from "@vitejs/plugin-react";
+
+// Base relativa (./) para funcionar tanto no Firebase Hosting quanto no
+// GitHub Pages, sem depender do nome do repositório na URL.
+export default defineConfig({
+  plugins: [react()],
+  base: "./",
+});
